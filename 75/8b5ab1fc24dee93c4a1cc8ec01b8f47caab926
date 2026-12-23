@@ -1,0 +1,1634 @@
+.gitattributes
+  h_80ff63418ac64d 1
+.gitignore
+  h_80ff63418ac64d 1-33
+CITATION.cff
+  h_80ff63418ac64d 1-23
+LICENSE
+  h_80ff63418ac64d 1-21
+LICENSES/CtrlWorld-LICENSE.txt
+  h_80ff63418ac64d 1-21
+LICENSES/Genie-LICENSE-CC-BY-NC-SA-4.0.txt
+  h_80ff63418ac64d 1-438
+LICENSES/Genie-LICENSE-NOTICE.txt
+  h_80ff63418ac64d 1-3
+NOTICE.txt
+  h_80ff63418ac64d 1-9
+README.md
+  h_80ff63418ac64d 1-123
+THIRD_PARTY.md
+  h_80ff63418ac64d 1-39
+calibrate.py
+  h_80ff63418ac64d 1-452
+configs/cosmos_model/genie_cosmos.yaml
+  h_80ff63418ac64d 1-102
+configs/rl/ctrlworld.yaml
+  h_80ff63418ac64d 1-141
+configs/rl/dreamdojo.yaml
+  h_80ff63418ac64d 1-113
+configs/rl/genie.yaml
+  h_80ff63418ac64d 1-66
+data/agibot.py
+  h_80ff63418ac64d 1-394
+data/agibot_dreamdojo.py
+  h_80ff63418ac64d 1-220
+data/conditions.py
+  h_80ff63418ac64d 1-205
+data/droid_reader.py
+  h_80ff63418ac64d 1-48
+data/genie_condition.py
+  h_80ff63418ac64d 1-210
+docs/calibration.md
+  h_80ff63418ac64d 1-46
+docs/fdce.md
+  h_80ff63418ac64d 1-28
+docs/paper-evaluation.md
+  h_80ff63418ac64d 1-44
+docs/setup.md
+  h_80ff63418ac64d 1-104
+docs/visualizations.md
+  h_80ff63418ac64d 1-72
+examples/compare.py
+  h_80ff63418ac64d 1-58
+examples/ctrlworld/README.md
+  h_80ff63418ac64d 1-42
+examples/ctrlworld/droid_b89bf1b3_anchor_3/source.json
+  h_80ff63418ac64d 1-138
+examples/ctrlworld/infer.py
+  h_80ff63418ac64d 1-121
+examples/ctrlworld/normalization.json
+  h_80ff63418ac64d 1-42
+examples/ctrlworld/roboarena_81a85b7c_F/source.json
+  h_80ff63418ac64d 1-19
+examples/dreamdojo/README.md
+  h_80ff63418ac64d 1-40
+examples/dreamdojo/infer.py
+  h_80ff63418ac64d 1-93
+examples/dreamdojo/task_354_episode_659254_start_000350/source.json
+  h_80ff63418ac64d 1-140
+examples/dreamdojo/task_375_episode_667783_start_001200/source.json
+  h_80ff63418ac64d 1-140
+examples/genie/README.md
+  h_80ff63418ac64d 1-40
+examples/genie/infer.py
+  h_80ff63418ac64d 1-122
+examples/genie/task_352_episode_659732_start_000665/source.json
+  h_80ff63418ac64d 1-28
+examples/genie/task_362_episode_726892_start_000355/source.json
+  h_80ff63418ac64d 1-28
+examples/video.py
+  h_80ff63418ac64d 1-17
+main.py
+  h_80ff63418ac64d 1-19
+models/action_patches/patches.py
+  h_80ff63418ac64d 1-298
+models/cosmos_models/models/autoencoders/autoencoder_kl_wan.py
+  h_80ff63418ac64d 1-1090
+models/cosmos_models/models/transformers/transformer_cosmos.py
+  h_80ff63418ac64d 1-587
+models/cosmos_models/models/transformers/transformer_cosmos_multiview.py
+  h_80ff63418ac64d 1-662
+models/ctrl_world/__init__.py
+  h_80ff63418ac64d 1
+models/ctrl_world/config.py
+  h_80ff63418ac64d 1-23
+models/ctrl_world/ctrl_world.py
+  h_80ff63418ac64d 1-148
+models/ctrl_world/eval_rollout.py
+  h_80ff63418ac64d 1-56
+models/ctrl_world/pipeline_ctrl_world.py
+  h_80ff63418ac64d 1-349
+models/ctrl_world/pipeline_stable_video_diffusion.py
+  h_80ff63418ac64d 1-742
+models/ctrl_world/unet_spatio_temporal_condition.py
+  h_80ff63418ac64d 1-522
+models/genie/gesim_adapter.py
+  h_80ff63418ac64d 1-119
+models/genie/gesim_runtime.py
+  h_80ff63418ac64d 1-198
+models/genie/infer_gesim.py
+  h_80ff63418ac64d 1-130
+models/genie/lora_utils.py
+  h_80ff63418ac64d 1-43
+models/pipeline/custom_pipeline.py
+  h_80ff63418ac64d 1-1000
+models/pipeline/gesim_cosmos2_pipeline_utils/image_processor.py
+  h_80ff63418ac64d 1-1320
+models/pipeline/gesim_cosmos2_pipeline_utils/pipeline_output.py
+  h_80ff63418ac64d 1-40
+models/pipeline/gesim_cosmos2_pipeline_utils/scheduling_flow_match_euler_discrete.py
+  h_80ff63418ac64d 1-561
+models/pipeline/gesim_cosmos2_pipeline_utils/video_processor.py
+  h_80ff63418ac64d 1-113
+models/pipeline/gesim_pipeline.py
+  h_80ff63418ac64d 1-829
+models/policies/__init__.py
+  h_80ff63418ac64d 1-7
+models/policies/base.py
+  h_80ff63418ac64d 1-25
+models/policies/ctrlworld.py
+  h_80ff63418ac64d 1-148
+models/policies/dreamdojo.py
+  h_80ff63418ac64d 1-85
+models/policies/dreamdojo_runtime.py
+  h_80ff63418ac64d 1-272
+models/policies/genie.py
+  h_80ff63418ac64d 1-113
+models/policies/genie_policy.py
+  h_80ff63418ac64d 1-103
+models/registry.py
+  h_80ff63418ac64d 1-7
+paper_eval.py
+  h_80ff63418ac64d 1-125
+prepare_data.py
+  h_80ff63418ac64d 1-137
+requirements.txt
+  h_80ff63418ac64d 1-74
+runner/native.py
+  h_80ff63418ac64d 1-12
+runner/paper_genie.py
+  h_80ff63418ac64d 1-123
+runner/paper_metrics.py
+  h_80ff63418ac64d 1-62
+runner/paper_worker.py
+  h_80ff63418ac64d 1-141
+runner/precision.py
+  h_80ff63418ac64d 1-28
+runner/rewards/__init__.py
+  h_80ff63418ac64d 1
+runner/rewards/attention.py
+  h_80ff63418ac64d 1-45
+runner/rewards/cowtracker_tracking.py
+  h_80ff63418ac64d 1-117
+runner/rewards/fdce_alignment.py
+  h_80ff63418ac64d 1-491
+runner/rewards/fdce_cache.py
+  h_80ff63418ac64d 1-79
+runner/rewards/joint.py
+  h_80ff63418ac64d 1-173
+runner/rewards/sam_tracking.py
+  h_80ff63418ac64d 1-185
+runner/rewards/video_metrics.py
+  h_80ff63418ac64d 1-356
+runner/rewards/visual.py
+  h_80ff63418ac64d 1-23
+runner/rl/__init__.py
+  h_80ff63418ac64d 1
+runner/rl/advantage.py
+  h_80ff63418ac64d 1-38
+runner/rl/evaluation.py
+  h_80ff63418ac64d 1-45
+runner/rl/loss.py
+  h_80ff63418ac64d 1-33
+runner/rl/muon.py
+  h_80ff63418ac64d 1-99
+runner/rl/timesteps.py
+  h_80ff63418ac64d 1-50
+runner/rl/trainer.py
+  h_80ff63418ac64d 1-250
+runner/rl/transitions.py
+  h_80ff63418ac64d 1-114
+runner/rng.py
+  h_80ff63418ac64d 1-25
+runner/train.py
+  h_80ff63418ac64d 1-175
+runner/weights.py
+  h_80ff63418ac64d 1-30
+scripts/droid/README.md
+  h_80ff63418ac64d 1-27
+scripts/droid/prepare_droid_latents.py
+  h_80ff63418ac64d 1-290
+scripts/export_policy.py
+  h_80ff63418ac64d 1-63
+scripts/train_multi_node.sh
+  h_80ff63418ac64d 1-27
+scripts/train_single_node.sh
+  h_80ff63418ac64d 1-17
+splits/README.md
+  h_80ff63418ac64d 1-47
+splits/agibot_beta.jsonl
+  h_80ff63418ac64d 1-512
+splits/ctrlworld.jsonl
+  h_80ff63418ac64d 1-256
+splits/dreamdojo.jsonl
+  h_80ff63418ac64d 1-1001
+splits/droid_official_action_stat.json
+  h_80ff63418ac64d 1
+splits/genie.jsonl
+  h_80ff63418ac64d 1-1000
+splits/long_ids.txt
+  h_80ff63418ac64d 1-750
+splits/protocol.json
+  h_80ff63418ac64d 1-71
+splits/short_ids.txt
+  h_80ff63418ac64d 1-1000
+splits/train_ids.txt
+  h_80ff63418ac64d 1-6994
+third_party/DreamDojo/LICENSE
+  h_80ff63418ac64d 1-201
+third_party/DreamDojo/configs/2b_480_640_agibot.yaml
+  h_80ff63418ac64d 1-27
+third_party/DreamDojo/cosmos_predict2/__about__.py
+  h_80ff63418ac64d 1-16
+third_party/DreamDojo/cosmos_predict2/__init__.py
+  h_80ff63418ac64d 1-32
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/__init__.py
+  h_80ff63418ac64d 1-15
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/attention/__init__.py
+  h_80ff63418ac64d 1-29
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/attention/backends.py
+  h_80ff63418ac64d 1-348
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/attention/checks.py
+  h_80ff63418ac64d 1-500
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/attention/cudnn/__init__.py
+  h_80ff63418ac64d 1-97
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/attention/cudnn/checks.py
+  h_80ff63418ac64d 1-128
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/attention/cudnn/cudnn_forward.py
+  h_80ff63418ac64d 1-411
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/attention/cudnn/functions.py
+  h_80ff63418ac64d 1-262
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/attention/cudnn/meta.py
+  h_80ff63418ac64d 1-63
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/attention/cudnn/stubs.py
+  h_80ff63418ac64d 1-46
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/attention/flash2/__init__.py
+  h_80ff63418ac64d 1-96
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/attention/flash2/checks.py
+  h_80ff63418ac64d 1-112
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/attention/flash2/functions.py
+  h_80ff63418ac64d 1-170
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/attention/flash2/meta.py
+  h_80ff63418ac64d 1-64
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/attention/flash2/stubs.py
+  h_80ff63418ac64d 1-46
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/attention/flash3/__init__.py
+  h_80ff63418ac64d 1-94
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/attention/flash3/checks.py
+  h_80ff63418ac64d 1-134
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/attention/flash3/functions.py
+  h_80ff63418ac64d 1-184
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/attention/flash3/meta.py
+  h_80ff63418ac64d 1-64
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/attention/flash3/stubs.py
+  h_80ff63418ac64d 1-46
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/attention/frontend.py
+  h_80ff63418ac64d 1-587
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/attention/masks.py
+  h_80ff63418ac64d 1-61
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/attention/natten/__init__.py
+  h_80ff63418ac64d 1-95
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/attention/natten/checks.py
+  h_80ff63418ac64d 1-391
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/attention/natten/functions.py
+  h_80ff63418ac64d 1-293
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/attention/natten/meta.py
+  h_80ff63418ac64d 1-67
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/attention/natten/stubs.py
+  h_80ff63418ac64d 1-64
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/attention/utils/__init__.py
+  h_80ff63418ac64d 1-83
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/attention/utils/environment.py
+  h_80ff63418ac64d 1-36
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/attention/utils/safe_log.py
+  h_80ff63418ac64d 1-65
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/attention/varlen.py
+  h_80ff63418ac64d 1-120
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/auxiliary/__init__.py
+  h_80ff63418ac64d 1-14
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/auxiliary/guardrail/__init__.py
+  h_80ff63418ac64d 1-14
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/auxiliary/guardrail/blocklist/__init__.py
+  h_80ff63418ac64d 1-14
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/auxiliary/guardrail/blocklist/blocklist.py
+  h_80ff63418ac64d 1-248
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/auxiliary/guardrail/blocklist/profile_blocklist.py
+  h_80ff63418ac64d 1-59
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/auxiliary/guardrail/blocklist/utils.py
+  h_80ff63418ac64d 1-45
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/auxiliary/guardrail/common/__init__.py
+  h_80ff63418ac64d 1-14
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/auxiliary/guardrail/common/core.py
+  h_80ff63418ac64d 1-75
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/auxiliary/guardrail/common/io_utils.py
+  h_80ff63418ac64d 1-78
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/auxiliary/guardrail/common/presets.py
+  h_80ff63418ac64d 1-78
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/auxiliary/guardrail/face_blur_filter/__init__.py
+  h_80ff63418ac64d 1-14
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/auxiliary/guardrail/face_blur_filter/blur_utils.py
+  h_80ff63418ac64d 1-35
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/auxiliary/guardrail/face_blur_filter/face_blur_filter.py
+  h_80ff63418ac64d 1-242
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/auxiliary/guardrail/face_blur_filter/retinaface_utils.py
+  h_80ff63418ac64d 1-117
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/auxiliary/guardrail/llamaGuard3/__init__.py
+  h_80ff63418ac64d 1-14
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/auxiliary/guardrail/llamaGuard3/categories.py
+  h_80ff63418ac64d 1-31
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/auxiliary/guardrail/llamaGuard3/llamaGuard3.py
+  h_80ff63418ac64d 1-130
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/auxiliary/guardrail/qwen3guard/__init__.py
+  h_80ff63418ac64d 1-15
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/auxiliary/guardrail/qwen3guard/categories.py
+  h_80ff63418ac64d 1-23
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/auxiliary/guardrail/qwen3guard/qwen3guard.py
+  h_80ff63418ac64d 1-102
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/auxiliary/guardrail/video_content_safety_filter/__init__.py
+  h_80ff63418ac64d 1-14
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/auxiliary/guardrail/video_content_safety_filter/model.py
+  h_80ff63418ac64d 1-60
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/auxiliary/guardrail/video_content_safety_filter/video_content_safety_filter.py
+  h_80ff63418ac64d 1-187
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/auxiliary/guardrail/video_content_safety_filter/vision_encoder.py
+  h_80ff63418ac64d 1-42
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/callbacks/__init__.py
+  h_80ff63418ac64d 1-15
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/callbacks/every_n.py
+  h_80ff63418ac64d 1-85
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/callbacks/image_grad_clip.py
+  h_80ff63418ac64d 1-78
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/callbacks/manual_gc.py
+  h_80ff63418ac64d 1-49
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/checkpointer/__init__.py
+  h_80ff63418ac64d 1-15
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/checkpointer/base.py
+  h_80ff63418ac64d 1-177
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/checkpointer/ddp.py
+  h_80ff63418ac64d 1-445
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/checkpointer/dummy.py
+  h_80ff63418ac64d 1-47
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/checkpointer/s3_filesystem.py
+  h_80ff63418ac64d 1-330
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/checkpointer/safe_broadcast.py
+  h_80ff63418ac64d 1-96
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/checkpointer/tp.py
+  h_80ff63418ac64d 1-42
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/checkpointer/tp_ema.py
+  h_80ff63418ac64d 1-93
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/config.py
+  h_80ff63418ac64d 1-517
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/configs/lr_scheduler.py
+  h_80ff63418ac64d 1-26
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/datasets/__init__.py
+  h_80ff63418ac64d 1-15
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/datasets/augmentors/merge_datadict.py
+  h_80ff63418ac64d 1-54
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/datasets/augmentors/v3_text_transforms.py
+  h_80ff63418ac64d 1-213
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/datasets/decoders/__init__.py
+  h_80ff63418ac64d 1-14
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/datasets/decoders/json_loader.py
+  h_80ff63418ac64d 1-33
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/datasets/decoders/pkl_loader.py
+  h_80ff63418ac64d 1-33
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/datasets/decoders/video_decoder.py
+  h_80ff63418ac64d 1-775
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/datasets/joint_training.py
+  h_80ff63418ac64d 1-105
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/datasets/mock_dataset.py
+  h_80ff63418ac64d 1-186
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/datasets/webdataset/__init__.py
+  h_80ff63418ac64d 1-14
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/datasets/webdataset/augmentors/augmentor.py
+  h_80ff63418ac64d 1-64
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/datasets/webdataset/augmentors/geometry/camera.py
+  h_80ff63418ac64d 1-184
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/datasets/webdataset/augmentors/geometry/depth.py
+  h_80ff63418ac64d 1-184
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/datasets/webdataset/augmentors/geometry/pointcloud.py
+  h_80ff63418ac64d 1-390
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/datasets/webdataset/augmentors/image/__init__.py
+  h_80ff63418ac64d 1-14
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/datasets/webdataset/augmentors/image/cropping.py
+  h_80ff63418ac64d 1-122
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/datasets/webdataset/augmentors/image/flip.py
+  h_80ff63418ac64d 1-44
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/datasets/webdataset/augmentors/image/misc.py
+  h_80ff63418ac64d 1-61
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/datasets/webdataset/augmentors/image/normalize.py
+  h_80ff63418ac64d 1-48
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/datasets/webdataset/augmentors/image/padding.py
+  h_80ff63418ac64d 1-82
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/datasets/webdataset/augmentors/image/resize.py
+  h_80ff63418ac64d 1-190
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/datasets/webdataset/config/schema.py
+  h_80ff63418ac64d 1-84
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/datasets/webdataset/dataloader.py
+  h_80ff63418ac64d 1-78
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/datasets/webdataset/decoders/__init__.py
+  h_80ff63418ac64d 1-14
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/datasets/webdataset/decoders/depth.py
+  h_80ff63418ac64d 1-153
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/datasets/webdataset/decoders/image.py
+  h_80ff63418ac64d 1-45
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/datasets/webdataset/decoders/pickle.py
+  h_80ff63418ac64d 1-33
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/datasets/webdataset/distributors/__init__.py
+  h_80ff63418ac64d 1-28
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/datasets/webdataset/distributors/basic.py
+  h_80ff63418ac64d 1-158
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/datasets/webdataset/distributors/multi_aspect_ratio.py
+  h_80ff63418ac64d 1-274
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/datasets/webdataset/distributors/multi_aspect_ratio_v2.py
+  h_80ff63418ac64d 1-252
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/datasets/webdataset/utils/iterators.py
+  h_80ff63418ac64d 1-619
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/datasets/webdataset/utils/misc.py
+  h_80ff63418ac64d 1-90
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/datasets/webdataset/utils/stream.py
+  h_80ff63418ac64d 1-111
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/datasets/webdataset/webdataset.py
+  h_80ff63418ac64d 1-286
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/datasets/webdataset/webdataset_ext.py
+  h_80ff63418ac64d 1-118
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/flags.py
+  h_80ff63418ac64d 1-52
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/functional/batch_ops.py
+  h_80ff63418ac64d 1-61
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/functional/lr_scheduler.py
+  h_80ff63418ac64d 1-178
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/functional/multi_step.py
+  h_80ff63418ac64d 1-60
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/functional/runge_kutta.py
+  h_80ff63418ac64d 1-333
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/lazy_config/__init__.py
+  h_80ff63418ac64d 1-65
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/lazy_config/file_io.py
+  h_80ff63418ac64d 1-25
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/lazy_config/instantiate.py
+  h_80ff63418ac64d 1-120
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/lazy_config/lazy.py
+  h_80ff63418ac64d 1-430
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/lazy_config/omegaconf_patch.py
+  h_80ff63418ac64d 1-65
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/lazy_config/registry.py
+  h_80ff63418ac64d 1-75
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/model.py
+  h_80ff63418ac64d 1-129
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/models/abstract_emb_model.py
+  h_80ff63418ac64d 1-104
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/modules/camera.py
+  h_80ff63418ac64d 1-660
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/modules/denoiser_scaling.py
+  h_80ff63418ac64d 1-64
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/modules/edm_sampler.py
+  h_80ff63418ac64d 1-69
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/modules/edm_sde.py
+  h_80ff63418ac64d 1-43
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/modules/image_embeddings.py
+  h_80ff63418ac64d 1-766
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/modules/input_handling/utils.py
+  h_80ff63418ac64d 1-131
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/modules/nlp/encodings.py
+  h_80ff63418ac64d 1-209
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/modules/nlp/t5xxl/t5encoder.json
+  h_80ff63418ac64d 1-51
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/modules/nlp/t5xxl/t5encoder.py
+  h_80ff63418ac64d 1-212
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/modules/res_sampler.py
+  h_80ff63418ac64d 1-287
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/modules/volume_render.py
+  h_80ff63418ac64d 1-142
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/serialization.py
+  h_80ff63418ac64d 1-379
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/trainer.py
+  h_80ff63418ac64d 1-353
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/__init__.py
+  h_80ff63418ac64d 1-15
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/callback.py
+  h_80ff63418ac64d 1-606
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/checkpoint_db.py
+  h_80ff63418ac64d 1-962
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/checkpointer.py
+  h_80ff63418ac64d 1-502
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/cluster_env.py
+  h_80ff63418ac64d 1-166
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/config_helper.py
+  h_80ff63418ac64d 1-224
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/context_managers.py
+  h_80ff63418ac64d 1-55
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/context_parallel.py
+  h_80ff63418ac64d 1-255
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/count_params.py
+  h_80ff63418ac64d 1-23
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/dataloader.py
+  h_80ff63418ac64d 1-105
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/dataset_utils.py
+  h_80ff63418ac64d 1-345
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/denoise_prediction.py
+  h_80ff63418ac64d 1-28
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/device.py
+  h_80ff63418ac64d 1-114
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/disabled_train.py
+  h_80ff63418ac64d 1-22
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/distributed.py
+  h_80ff63418ac64d 1-443
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/easy_io/__init__.py
+  h_80ff63418ac64d 1-14
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/easy_io/backends/__init__.py
+  h_80ff63418ac64d 1-36
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/easy_io/backends/auto_auth.py
+  h_80ff63418ac64d 1-70
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/easy_io/backends/base_backend.py
+  h_80ff63418ac64d 1-147
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/easy_io/backends/boto3_backend.py
+  h_80ff63418ac64d 1-866
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/easy_io/backends/boto3_client.py
+  h_80ff63418ac64d 1-640
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/easy_io/backends/http_backend.py
+  h_80ff63418ac64d 1-198
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/easy_io/backends/local_backend.py
+  h_80ff63418ac64d 1-599
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/easy_io/backends/msc_backend.py
+  h_80ff63418ac64d 1-911
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/easy_io/backends/registry_utils.py
+  h_80ff63418ac64d 1-130
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/easy_io/easy_io.py
+  h_80ff63418ac64d 1-1116
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/easy_io/file_client.py
+  h_80ff63418ac64d 1-459
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/easy_io/handlers/__init__.py
+  h_80ff63418ac64d 1-29
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/easy_io/handlers/base.py
+  h_80ff63418ac64d 1-44
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/easy_io/handlers/byte_handler.py
+  h_80ff63418ac64d 1-39
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/easy_io/handlers/csv_handler.py
+  h_80ff63418ac64d 1-42
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/easy_io/handlers/gzip_handler.py
+  h_80ff63418ac64d 1-33
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/easy_io/handlers/imageio_video_handler.py
+  h_80ff63418ac64d 1-168
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/easy_io/handlers/json_handler.py
+  h_80ff63418ac64d 1-49
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/easy_io/handlers/jsonl_handler.py
+  h_80ff63418ac64d 1-80
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/easy_io/handlers/np_handler.py
+  h_80ff63418ac64d 1-89
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/easy_io/handlers/pandas_handler.py
+  h_80ff63418ac64d 1-31
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/easy_io/handlers/pickle_handler.py
+  h_80ff63418ac64d 1-42
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/easy_io/handlers/pil_handler.py
+  h_80ff63418ac64d 1-96
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/easy_io/handlers/registry_utils.py
+  h_80ff63418ac64d 1-89
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/easy_io/handlers/tarfile_handler.py
+  h_80ff63418ac64d 1-39
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/easy_io/handlers/torch_handler.py
+  h_80ff63418ac64d 1-34
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/easy_io/handlers/torchjit_handler.py
+  h_80ff63418ac64d 1-34
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/easy_io/handlers/trimesh_handler.py
+  h_80ff63418ac64d 1-36
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/easy_io/handlers/txt_handler.py
+  h_80ff63418ac64d 1-34
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/easy_io/handlers/yaml_handler.py
+  h_80ff63418ac64d 1-38
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/ema.py
+  h_80ff63418ac64d 1-366
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/embedding_concat_strategy.py
+  h_80ff63418ac64d 1-25
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/env_parsers/cred_env_parser.py
+  h_80ff63418ac64d 1-61
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/env_parsers/customization_env_parser.py
+  h_80ff63418ac64d 1-31
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/env_parsers/env_parser.py
+  h_80ff63418ac64d 1-127
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/env_parsers/inference_env_parser.py
+  h_80ff63418ac64d 1-45
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/fsdp_helper.py
+  h_80ff63418ac64d 1-159
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/fused_adam.py
+  h_80ff63418ac64d 1-383
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/fused_nan_to_num.py
+  h_80ff63418ac64d 1-24
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/graph.py
+  h_80ff63418ac64d 1-444
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/high_sigma_strategy.py
+  h_80ff63418ac64d 1-28
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/launch.py
+  h_80ff63418ac64d 1-176
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/log.py
+  h_80ff63418ac64d 1-162
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/misc.py
+  h_80ff63418ac64d 1-651
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/object_store.py
+  h_80ff63418ac64d 1-377
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/optim_instantiate.py
+  h_80ff63418ac64d 1-86
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/parallel_state_helper.py
+  h_80ff63418ac64d 1-35
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/primitives.py
+  h_80ff63418ac64d 1-29
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/profiling.py
+  h_80ff63418ac64d 1-139
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/registry.py
+  h_80ff63418ac64d 1-160
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/replace_bg_color.py
+  h_80ff63418ac64d 1-124
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/s3_utils.py
+  h_80ff63418ac64d 1-139
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/scheduler.py
+  h_80ff63418ac64d 1-64
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/submit_job_helper.py
+  h_80ff63418ac64d 1-37
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/timer.py
+  h_80ff63418ac64d 1-288
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/tone_curve.py
+  h_80ff63418ac64d 1-197
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/training.py
+  h_80ff63418ac64d 1-171
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/validator.py
+  h_80ff63418ac64d 1-514
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/validator_params.py
+  h_80ff63418ac64d 1-184
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/utils/wandb_util.py
+  h_80ff63418ac64d 1-118
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/visualize/__init__.py
+  h_80ff63418ac64d 1-16
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/visualize/img.py
+  h_80ff63418ac64d 1-148
+third_party/DreamDojo/cosmos_predict2/_src/imaginaire/visualize/video.py
+  h_80ff63418ac64d 1-97
+third_party/DreamDojo/cosmos_predict2/_src/predict2/__init__.py
+  h_80ff63418ac64d 1-15
+third_party/DreamDojo/cosmos_predict2/_src/predict2/action/configs/action_conditioned/conditioner.py
+  h_80ff63418ac64d 1-302
+third_party/DreamDojo/cosmos_predict2/_src/predict2/action/configs/action_conditioned/config.py
+  h_80ff63418ac64d 1-106
+third_party/DreamDojo/cosmos_predict2/_src/predict2/action/configs/action_conditioned/data.py
+  h_80ff63418ac64d 1-242
+third_party/DreamDojo/cosmos_predict2/_src/predict2/action/configs/action_conditioned/experiment/exp_2B_action_conditioned_rectify_flow.py
+  h_80ff63418ac64d 1-695
+third_party/DreamDojo/cosmos_predict2/_src/predict2/action/configs/action_conditioned/experiment/exp_2B_action_conditioned_rectify_flow_gr00t.py
+  h_80ff63418ac64d 1-886
+third_party/DreamDojo/cosmos_predict2/_src/predict2/action/configs/action_conditioned/model.py
+  h_80ff63418ac64d 1-75
+third_party/DreamDojo/cosmos_predict2/_src/predict2/action/configs/action_conditioned/net.py
+  h_80ff63418ac64d 1-145
+third_party/DreamDojo/cosmos_predict2/_src/predict2/action/datasets/__init__.py
+  h_80ff63418ac64d 1-16
+third_party/DreamDojo/cosmos_predict2/_src/predict2/action/datasets/dataset_local.py
+  h_80ff63418ac64d 1-432
+third_party/DreamDojo/cosmos_predict2/_src/predict2/action/datasets/dataset_utils.py
+  h_80ff63418ac64d 1-350
+third_party/DreamDojo/cosmos_predict2/_src/predict2/action/datasets/webdataset_s3.py
+  h_80ff63418ac64d 1-761
+third_party/DreamDojo/cosmos_predict2/_src/predict2/action/inference/inference.py
+  h_80ff63418ac64d 1-343
+third_party/DreamDojo/cosmos_predict2/_src/predict2/action/inference/inference_gr00t.py
+  h_80ff63418ac64d 1-364
+third_party/DreamDojo/cosmos_predict2/_src/predict2/action/inference/inference_gr00t_warmup.py
+  h_80ff63418ac64d 1-279
+third_party/DreamDojo/cosmos_predict2/_src/predict2/action/inference/inference_pipeline.py
+  h_80ff63418ac64d 1-360
+third_party/DreamDojo/cosmos_predict2/_src/predict2/action/models/action_conditioned_video2world_model.py
+  h_80ff63418ac64d 1-318
+third_party/DreamDojo/cosmos_predict2/_src/predict2/action/models/action_conditioned_video2world_rectified_flow_model.py
+  h_80ff63418ac64d 1-294
+third_party/DreamDojo/cosmos_predict2/_src/predict2/action/networks/action_conditioned_minimal_v1_lvg_dit.py
+  h_80ff63418ac64d 1-352
+third_party/DreamDojo/cosmos_predict2/_src/predict2/callbacks/__init__.py
+  h_80ff63418ac64d 1-15
+third_party/DreamDojo/cosmos_predict2/_src/predict2/callbacks/compile_tokenizer.py
+  h_80ff63418ac64d 1-61
+third_party/DreamDojo/cosmos_predict2/_src/predict2/callbacks/dataloading_monitor.py
+  h_80ff63418ac64d 1-95
+third_party/DreamDojo/cosmos_predict2/_src/predict2/callbacks/device_monitor.py
+  h_80ff63418ac64d 1-199
+third_party/DreamDojo/cosmos_predict2/_src/predict2/callbacks/every_n_draw_sample.py
+  h_80ff63418ac64d 1-364
+third_party/DreamDojo/cosmos_predict2/_src/predict2/callbacks/grad_clip.py
+  h_80ff63418ac64d 1-112
+third_party/DreamDojo/cosmos_predict2/_src/predict2/callbacks/heart_beat.py
+  h_80ff63418ac64d 1-106
+third_party/DreamDojo/cosmos_predict2/_src/predict2/callbacks/iter_speed.py
+  h_80ff63418ac64d 1-106
+third_party/DreamDojo/cosmos_predict2/_src/predict2/callbacks/val_loss_computation.py
+  h_80ff63418ac64d 1-330
+third_party/DreamDojo/cosmos_predict2/_src/predict2/callbacks/validation_draw_sample.py
+  h_80ff63418ac64d 1-407
+third_party/DreamDojo/cosmos_predict2/_src/predict2/callbacks/wandb_log.py
+  h_80ff63418ac64d 1-242
+third_party/DreamDojo/cosmos_predict2/_src/predict2/camera/configs/multiview_camera/conditioner.py
+  h_80ff63418ac64d 1-338
+third_party/DreamDojo/cosmos_predict2/_src/predict2/camera/configs/multiview_camera/config.py
+  h_80ff63418ac64d 1-104
+third_party/DreamDojo/cosmos_predict2/_src/predict2/camera/configs/multiview_camera/data.py
+  h_80ff63418ac64d 1-20
+third_party/DreamDojo/cosmos_predict2/_src/predict2/camera/configs/multiview_camera/experiment/exp_2b.py
+  h_80ff63418ac64d 1-306
+third_party/DreamDojo/cosmos_predict2/_src/predict2/camera/configs/multiview_camera/model.py
+  h_80ff63418ac64d 1-88
+third_party/DreamDojo/cosmos_predict2/_src/predict2/camera/configs/multiview_camera/net.py
+  h_80ff63418ac64d 1-113
+third_party/DreamDojo/cosmos_predict2/_src/predict2/camera/models/multiview_camera_ar_video2world_model.py
+  h_80ff63418ac64d 1-318
+third_party/DreamDojo/cosmos_predict2/_src/predict2/camera/models/multiview_camera_frameinit_video2world_model.py
+  h_80ff63418ac64d 1-283
+third_party/DreamDojo/cosmos_predict2/_src/predict2/camera/models/multiview_camera_video2world_model.py
+  h_80ff63418ac64d 1-302
+third_party/DreamDojo/cosmos_predict2/_src/predict2/camera/networks/dit_multiview_camera.py
+  h_80ff63418ac64d 1-1871
+third_party/DreamDojo/cosmos_predict2/_src/predict2/camera/networks/dit_multiview_camera_ar.py
+  h_80ff63418ac64d 1-1872
+third_party/DreamDojo/cosmos_predict2/_src/predict2/camera/utils.py
+  h_80ff63418ac64d 1-195
+third_party/DreamDojo/cosmos_predict2/_src/predict2/checkpointer/__init__.py
+  h_80ff63418ac64d 1-15
+third_party/DreamDojo/cosmos_predict2/_src/predict2/checkpointer/dcp.py
+  h_80ff63418ac64d 1-778
+third_party/DreamDojo/cosmos_predict2/_src/predict2/conditioner.py
+  h_80ff63418ac64d 1-577
+third_party/DreamDojo/cosmos_predict2/_src/predict2/configs/__init__.py
+  h_80ff63418ac64d 1-15
+third_party/DreamDojo/cosmos_predict2/_src/predict2/configs/common/__init__.py
+  h_80ff63418ac64d 1-15
+third_party/DreamDojo/cosmos_predict2/_src/predict2/configs/common/defaults/__init__.py
+  h_80ff63418ac64d 1-15
+third_party/DreamDojo/cosmos_predict2/_src/predict2/configs/common/defaults/callbacks.py
+  h_80ff63418ac64d 1-72
+third_party/DreamDojo/cosmos_predict2/_src/predict2/configs/common/defaults/checkpoint.py
+  h_80ff63418ac64d 1-69
+third_party/DreamDojo/cosmos_predict2/_src/predict2/configs/common/defaults/ckpt_type.py
+  h_80ff63418ac64d 1-31
+third_party/DreamDojo/cosmos_predict2/_src/predict2/configs/common/defaults/dataloader.py
+  h_80ff63418ac64d 1-131
+third_party/DreamDojo/cosmos_predict2/_src/predict2/configs/common/defaults/ema.py
+  h_80ff63418ac64d 1-29
+third_party/DreamDojo/cosmos_predict2/_src/predict2/configs/common/defaults/optimizer.py
+  h_80ff63418ac64d 1-47
+third_party/DreamDojo/cosmos_predict2/_src/predict2/configs/common/defaults/scheduler.py
+  h_80ff63418ac64d 1-23
+third_party/DreamDojo/cosmos_predict2/_src/predict2/configs/common/defaults/tokenizer.py
+  h_80ff63418ac64d 1-33
+third_party/DreamDojo/cosmos_predict2/_src/predict2/configs/common/mock_data.py
+  h_80ff63418ac64d 1-63
+third_party/DreamDojo/cosmos_predict2/_src/predict2/configs/text2world/__init__.py
+  h_80ff63418ac64d 1-15
+third_party/DreamDojo/cosmos_predict2/_src/predict2/configs/text2world/config.py
+  h_80ff63418ac64d 1-99
+third_party/DreamDojo/cosmos_predict2/_src/predict2/configs/text2world/defaults/__init__.py
+  h_80ff63418ac64d 1-15
+third_party/DreamDojo/cosmos_predict2/_src/predict2/configs/text2world/defaults/callbacks.py
+  h_80ff63418ac64d 1-56
+third_party/DreamDojo/cosmos_predict2/_src/predict2/configs/text2world/defaults/conditioner.py
+  h_80ff63418ac64d 1-75
+third_party/DreamDojo/cosmos_predict2/_src/predict2/configs/text2world/defaults/model.py
+  h_80ff63418ac64d 1-63
+third_party/DreamDojo/cosmos_predict2/_src/predict2/configs/text2world/defaults/net.py
+  h_80ff63418ac64d 1-125
+third_party/DreamDojo/cosmos_predict2/_src/predict2/configs/video2world/__init__.py
+  h_80ff63418ac64d 1-15
+third_party/DreamDojo/cosmos_predict2/_src/predict2/configs/video2world/config.py
+  h_80ff63418ac64d 1-107
+third_party/DreamDojo/cosmos_predict2/_src/predict2/configs/video2world/defaults/__init__.py
+  h_80ff63418ac64d 1-15
+third_party/DreamDojo/cosmos_predict2/_src/predict2/configs/video2world/defaults/callbacks.py
+  h_80ff63418ac64d 1-57
+third_party/DreamDojo/cosmos_predict2/_src/predict2/configs/video2world/defaults/conditioner.py
+  h_80ff63418ac64d 1-378
+third_party/DreamDojo/cosmos_predict2/_src/predict2/configs/video2world/defaults/model.py
+  h_80ff63418ac64d 1-82
+third_party/DreamDojo/cosmos_predict2/_src/predict2/configs/video2world/defaults/net.py
+  h_80ff63418ac64d 1-110
+third_party/DreamDojo/cosmos_predict2/_src/predict2/configs/video2world/experiment/__init__.py
+  h_80ff63418ac64d 1-15
+third_party/DreamDojo/cosmos_predict2/_src/predict2/configs/video2world/experiment/reason_embeddings/__init__.py
+  h_80ff63418ac64d 1-15
+third_party/DreamDojo/cosmos_predict2/_src/predict2/configs/video2world/experiment/reason_embeddings/model_14b_reason_1p1.py
+  h_80ff63418ac64d 1-363
+third_party/DreamDojo/cosmos_predict2/_src/predict2/configs/video2world/experiment/reason_embeddings/model_14b_reason_1p1_rectified_flow.py
+  h_80ff63418ac64d 1-704
+third_party/DreamDojo/cosmos_predict2/_src/predict2/configs/video2world/experiment/reason_embeddings/model_2B_reason_1p1.py
+  h_80ff63418ac64d 1-557
+third_party/DreamDojo/cosmos_predict2/_src/predict2/configs/video2world/experiment/reason_embeddings/model_2B_reason_1p1_rectified_flow.py
+  h_80ff63418ac64d 1-969
+third_party/DreamDojo/cosmos_predict2/_src/predict2/configs/video2world/experiment/reason_embeddings/model_7b_reason_1p1.py
+  h_80ff63418ac64d 1-615
+third_party/DreamDojo/cosmos_predict2/_src/predict2/configs/video2world/experiment/reason_embeddings/stage3_14B_index_3.py
+  h_80ff63418ac64d 1-958
+third_party/DreamDojo/cosmos_predict2/_src/predict2/configs/video2world/experiment/reason_embeddings/stage3_2B.py
+  h_80ff63418ac64d 1-1828
+third_party/DreamDojo/cosmos_predict2/_src/predict2/configs/video2world/experiment/resume_text2world/__init__.py
+  h_80ff63418ac64d 1-15
+third_party/DreamDojo/cosmos_predict2/_src/predict2/configs/video2world/experiment/resume_text2world/sparse_14B.py
+  h_80ff63418ac64d 1-969
+third_party/DreamDojo/cosmos_predict2/_src/predict2/configs/video2world/experiment/resume_text2world/sparse_2B.py
+  h_80ff63418ac64d 1-2247
+third_party/DreamDojo/cosmos_predict2/_src/predict2/configs/video2world/experiment/resume_text2world/stage3.py
+  h_80ff63418ac64d 1-521
+third_party/DreamDojo/cosmos_predict2/_src/predict2/configs/video2world/experiment/resume_text2world/stage3_2B_ablation.py
+  h_80ff63418ac64d 1-3235
+third_party/DreamDojo/cosmos_predict2/_src/predict2/configs/video2world/experiment/resume_text2world/state3_14B_index_3.py
+  h_80ff63418ac64d 1-4326
+third_party/DreamDojo/cosmos_predict2/_src/predict2/configs/video2world/experiment/specialized_model/SFT_14B_RF.py
+  h_80ff63418ac64d 1-455
+third_party/DreamDojo/cosmos_predict2/_src/predict2/configs/video2world/experiment/specialized_model/SFT_2B.py
+  h_80ff63418ac64d 1-870
+third_party/DreamDojo/cosmos_predict2/_src/predict2/configs/video2world/experiment/specialized_model/SFT_2B_RF.py
+  h_80ff63418ac64d 1-866
+third_party/DreamDojo/cosmos_predict2/_src/predict2/configs/video2world/experiment/specialized_model/__init__.py
+  h_80ff63418ac64d 1-15
+third_party/DreamDojo/cosmos_predict2/_src/predict2/datasets/__init__.py
+  h_80ff63418ac64d 1-15
+third_party/DreamDojo/cosmos_predict2/_src/predict2/datasets/augmentor_provider.py
+  h_80ff63418ac64d 1-600
+third_party/DreamDojo/cosmos_predict2/_src/predict2/datasets/augmentors/__init__.py
+  h_80ff63418ac64d 1-15
+third_party/DreamDojo/cosmos_predict2/_src/predict2/datasets/augmentors/append_fps_frames_for_image.py
+  h_80ff63418ac64d 1-37
+third_party/DreamDojo/cosmos_predict2/_src/predict2/datasets/augmentors/caption_filter.py
+  h_80ff63418ac64d 1-173
+third_party/DreamDojo/cosmos_predict2/_src/predict2/datasets/augmentors/merge_datadict.py
+  h_80ff63418ac64d 1-50
+third_party/DreamDojo/cosmos_predict2/_src/predict2/datasets/augmentors/text_transforms_for_image.py
+  h_80ff63418ac64d 1-155
+third_party/DreamDojo/cosmos_predict2/_src/predict2/datasets/augmentors/text_transforms_for_video.py
+  h_80ff63418ac64d 1-174
+third_party/DreamDojo/cosmos_predict2/_src/predict2/datasets/augmentors/video_parsing.py
+  h_80ff63418ac64d 1-200
+third_party/DreamDojo/cosmos_predict2/_src/predict2/datasets/cached_replay_dataloader.py
+  h_80ff63418ac64d 1-510
+third_party/DreamDojo/cosmos_predict2/_src/predict2/datasets/data_sources/data_registration.py
+  h_80ff63418ac64d 1-40
+third_party/DreamDojo/cosmos_predict2/_src/predict2/datasets/data_sources/item_datasets_for_validation.py
+  h_80ff63418ac64d 1-53
+third_party/DreamDojo/cosmos_predict2/_src/predict2/datasets/data_sources/mock_data.py
+  h_80ff63418ac64d 1-134
+third_party/DreamDojo/cosmos_predict2/_src/predict2/datasets/dataset_provider.py
+  h_80ff63418ac64d 1-243
+third_party/DreamDojo/cosmos_predict2/_src/predict2/datasets/decoders/__init__.py
+  h_80ff63418ac64d 1-15
+third_party/DreamDojo/cosmos_predict2/_src/predict2/datasets/decoders/video_decoder.py
+  h_80ff63418ac64d 1-546
+third_party/DreamDojo/cosmos_predict2/_src/predict2/datasets/distributor/__init__.py
+  h_80ff63418ac64d 1-15
+third_party/DreamDojo/cosmos_predict2/_src/predict2/datasets/distributor/parallel_sync_multi_aspect_ratio.py
+  h_80ff63418ac64d 1-153
+third_party/DreamDojo/cosmos_predict2/_src/predict2/datasets/item_dataset.py
+  h_80ff63418ac64d 1-439
+third_party/DreamDojo/cosmos_predict2/_src/predict2/datasets/joint_dataloader.py
+  h_80ff63418ac64d 1-147
+third_party/DreamDojo/cosmos_predict2/_src/predict2/datasets/local_datasets/__init__.py
+  h_80ff63418ac64d 1-15
+third_party/DreamDojo/cosmos_predict2/_src/predict2/datasets/local_datasets/dataset_utils.py
+  h_80ff63418ac64d 1-312
+third_party/DreamDojo/cosmos_predict2/_src/predict2/datasets/local_datasets/dataset_video.py
+  h_80ff63418ac64d 1-322
+third_party/DreamDojo/cosmos_predict2/_src/predict2/datasets/utils.py
+  h_80ff63418ac64d 1-83
+third_party/DreamDojo/cosmos_predict2/_src/predict2/datasets/watchdog.py
+  h_80ff63418ac64d 1-282
+third_party/DreamDojo/cosmos_predict2/_src/predict2/datasets/webdataset.py
+  h_80ff63418ac64d 1-118
+third_party/DreamDojo/cosmos_predict2/_src/predict2/distill/__init__.py
+  h_80ff63418ac64d 1-16
+third_party/DreamDojo/cosmos_predict2/_src/predict2/distill/callbacks/every_n_draw_sample_scm.py
+  h_80ff63418ac64d 1-431
+third_party/DreamDojo/cosmos_predict2/_src/predict2/distill/callbacks/wandb_log_base.py
+  h_80ff63418ac64d 1-142
+third_party/DreamDojo/cosmos_predict2/_src/predict2/distill/callbacks/wandb_log_rcm.py
+  h_80ff63418ac64d 1-369
+third_party/DreamDojo/cosmos_predict2/_src/predict2/distill/checkpointer/__init__.py
+  h_80ff63418ac64d 1-15
+third_party/DreamDojo/cosmos_predict2/_src/predict2/distill/checkpointer/dcp.py
+  h_80ff63418ac64d 1-737
+third_party/DreamDojo/cosmos_predict2/_src/predict2/distill/checkpointer/dcp_distill.py
+  h_80ff63418ac64d 1-209
+third_party/DreamDojo/cosmos_predict2/_src/predict2/distill/configs/__init__.py
+  h_80ff63418ac64d 1-15
+third_party/DreamDojo/cosmos_predict2/_src/predict2/distill/configs/defaults/__init__.py
+  h_80ff63418ac64d 1-15
+third_party/DreamDojo/cosmos_predict2/_src/predict2/distill/configs/defaults/callbacks.py
+  h_80ff63418ac64d 1-66
+third_party/DreamDojo/cosmos_predict2/_src/predict2/distill/configs/defaults/ckpt_type.py
+  h_80ff63418ac64d 1-36
+third_party/DreamDojo/cosmos_predict2/_src/predict2/distill/configs/defaults/dataloader.py
+  h_80ff63418ac64d 1-124
+third_party/DreamDojo/cosmos_predict2/_src/predict2/distill/configs/defaults/discriminator.py
+  h_80ff63418ac64d 1-49
+third_party/DreamDojo/cosmos_predict2/_src/predict2/distill/configs/defaults/model.py
+  h_80ff63418ac64d 1-45
+third_party/DreamDojo/cosmos_predict2/_src/predict2/distill/configs/defaults/net.py
+  h_80ff63418ac64d 1-120
+third_party/DreamDojo/cosmos_predict2/_src/predict2/distill/configs/defaults/teacher_model_paths.py
+  h_80ff63418ac64d 1-91
+third_party/DreamDojo/cosmos_predict2/_src/predict2/distill/configs/defaults/tokenizer.py
+  h_80ff63418ac64d 1-39
+third_party/DreamDojo/cosmos_predict2/_src/predict2/distill/configs/experiment/__init__.py
+  h_80ff63418ac64d 1-15
+third_party/DreamDojo/cosmos_predict2/_src/predict2/distill/configs/experiment/experiments_dmd2_predict2p5.py
+  h_80ff63418ac64d 1-419
+third_party/DreamDojo/cosmos_predict2/_src/predict2/distill/configs/registry_predict2p5.py
+  h_80ff63418ac64d 1-112
+third_party/DreamDojo/cosmos_predict2/_src/predict2/distill/datasets/__init__.py
+  h_80ff63418ac64d 1-15
+third_party/DreamDojo/cosmos_predict2/_src/predict2/distill/datasets/data_sources/__init__.py
+  h_80ff63418ac64d 1-15
+third_party/DreamDojo/cosmos_predict2/_src/predict2/distill/datasets/data_sources/data_registration.py
+  h_80ff63418ac64d 1-44
+third_party/DreamDojo/cosmos_predict2/_src/predict2/distill/datasets/dataset_provider.py
+  h_80ff63418ac64d 1-241
+third_party/DreamDojo/cosmos_predict2/_src/predict2/distill/datasets/val_data_distillation_t2i_t5_v0.py
+  h_80ff63418ac64d 1-106
+third_party/DreamDojo/cosmos_predict2/_src/predict2/distill/inference/eval_distilled_predict2p5_model_cli_single.py
+  h_80ff63418ac64d 1-270
+third_party/DreamDojo/cosmos_predict2/_src/predict2/distill/models/distillation_base_mixin.py
+  h_80ff63418ac64d 1-998
+third_party/DreamDojo/cosmos_predict2/_src/predict2/distill/models/video2world_model_distill_dmd2.py
+  h_80ff63418ac64d 1-802
+third_party/DreamDojo/cosmos_predict2/_src/predict2/distill/modules/__init__.py
+  h_80ff63418ac64d 1-15
+third_party/DreamDojo/cosmos_predict2/_src/predict2/distill/networks/discriminator.py
+  h_80ff63418ac64d 1-266
+third_party/DreamDojo/cosmos_predict2/_src/predict2/distill/trainer/__init__.py
+  h_80ff63418ac64d 1-15
+third_party/DreamDojo/cosmos_predict2/_src/predict2/distill/trainer/trainer_distillation.py
+  h_80ff63418ac64d 1-351
+third_party/DreamDojo/cosmos_predict2/_src/predict2/distill/utils/config_helper.py
+  h_80ff63418ac64d 1-76
+third_party/DreamDojo/cosmos_predict2/_src/predict2/distill/utils/misc.py
+  h_80ff63418ac64d 1-95
+third_party/DreamDojo/cosmos_predict2/_src/predict2/distill/utils/model_loader.py
+  h_80ff63418ac64d 1-164
+third_party/DreamDojo/cosmos_predict2/_src/predict2/distill/utils/text_encoder_cache.py
+  h_80ff63418ac64d 1-150
+third_party/DreamDojo/cosmos_predict2/_src/predict2/distill/utils/torch_future.py
+  h_80ff63418ac64d 1-235
+third_party/DreamDojo/cosmos_predict2/_src/predict2/functional/__init__.py
+  h_80ff63418ac64d 1-15
+third_party/DreamDojo/cosmos_predict2/_src/predict2/inference/__init__.py
+  h_80ff63418ac64d 1-15
+third_party/DreamDojo/cosmos_predict2/_src/predict2/inference/get_t5_emb.py
+  h_80ff63418ac64d 1-174
+third_party/DreamDojo/cosmos_predict2/_src/predict2/inference/get_umt5_emb.py
+  h_80ff63418ac64d 1-615
+third_party/DreamDojo/cosmos_predict2/_src/predict2/inference/interpolator_cli.py
+  h_80ff63418ac64d 1-458
+third_party/DreamDojo/cosmos_predict2/_src/predict2/inference/interpolator_lib.py
+  h_80ff63418ac64d 1-343
+third_party/DreamDojo/cosmos_predict2/_src/predict2/inference/text2image.py
+  h_80ff63418ac64d 1-111
+third_party/DreamDojo/cosmos_predict2/_src/predict2/inference/utils.py
+  h_80ff63418ac64d 1-410
+third_party/DreamDojo/cosmos_predict2/_src/predict2/inference/video2world.py
+  h_80ff63418ac64d 1-881
+third_party/DreamDojo/cosmos_predict2/_src/predict2/interactive/callbacks/__init__.py
+  h_80ff63418ac64d 1-16
+third_party/DreamDojo/cosmos_predict2/_src/predict2/interactive/callbacks/wandb.py
+  h_80ff63418ac64d 1-155
+third_party/DreamDojo/cosmos_predict2/_src/predict2/interactive/configs/callbacks.py
+  h_80ff63418ac64d 1-59
+third_party/DreamDojo/cosmos_predict2/_src/predict2/interactive/configs/conditioner.py
+  h_80ff63418ac64d 1-37
+third_party/DreamDojo/cosmos_predict2/_src/predict2/interactive/configs/config_distill.py
+  h_80ff63418ac64d 1-115
+third_party/DreamDojo/cosmos_predict2/_src/predict2/interactive/configs/config_warmup.py
+  h_80ff63418ac64d 1-109
+third_party/DreamDojo/cosmos_predict2/_src/predict2/interactive/configs/data.py
+  h_80ff63418ac64d 1-316
+third_party/DreamDojo/cosmos_predict2/_src/predict2/interactive/configs/experiment/exp_action_self_forcing.py
+  h_80ff63418ac64d 1-407
+third_party/DreamDojo/cosmos_predict2/_src/predict2/interactive/configs/experiment/exp_action_warmup.py
+  h_80ff63418ac64d 1-238
+third_party/DreamDojo/cosmos_predict2/_src/predict2/interactive/configs/model.py
+  h_80ff63418ac64d 1-70
+third_party/DreamDojo/cosmos_predict2/_src/predict2/interactive/configs/net.py
+  h_80ff63418ac64d 1-144
+third_party/DreamDojo/cosmos_predict2/_src/predict2/interactive/datasets/dataset_action_warmup.py
+  h_80ff63418ac64d 1-92
+third_party/DreamDojo/cosmos_predict2/_src/predict2/interactive/datasets/utils.py
+  h_80ff63418ac64d 1-58
+third_party/DreamDojo/cosmos_predict2/_src/predict2/interactive/inference/action_video2world.py
+  h_80ff63418ac64d 1-790
+third_party/DreamDojo/cosmos_predict2/_src/predict2/interactive/inference/action_video2world_teleop.py
+  h_80ff63418ac64d 1-763
+third_party/DreamDojo/cosmos_predict2/_src/predict2/interactive/models/action_video2world_self_forcing.py
+  h_80ff63418ac64d 1-495
+third_party/DreamDojo/cosmos_predict2/_src/predict2/interactive/models/action_video2world_warmup.py
+  h_80ff63418ac64d 1-150
+third_party/DreamDojo/cosmos_predict2/_src/predict2/interactive/networks/blockmask.py
+  h_80ff63418ac64d 1-199
+third_party/DreamDojo/cosmos_predict2/_src/predict2/interactive/networks/dit_action_causal.py
+  h_80ff63418ac64d 1-260
+third_party/DreamDojo/cosmos_predict2/_src/predict2/interactive/networks/dit_causal.py
+  h_80ff63418ac64d 1-267
+third_party/DreamDojo/cosmos_predict2/_src/predict2/interactive/networks/ulysses.py
+  h_80ff63418ac64d 1-201
+third_party/DreamDojo/cosmos_predict2/_src/predict2/interactive/networks/utils.py
+  h_80ff63418ac64d 1-322
+third_party/DreamDojo/cosmos_predict2/_src/predict2/models/__init__.py
+  h_80ff63418ac64d 1-15
+third_party/DreamDojo/cosmos_predict2/_src/predict2/models/denoise_prediction.py
+  h_80ff63418ac64d 1-27
+third_party/DreamDojo/cosmos_predict2/_src/predict2/models/fm_solvers_unipc.py
+  h_80ff63418ac64d 1-766
+third_party/DreamDojo/cosmos_predict2/_src/predict2/models/interpolator_model.py
+  h_80ff63418ac64d 1-434
+third_party/DreamDojo/cosmos_predict2/_src/predict2/models/interpolator_model_rectified_flow.py
+  h_80ff63418ac64d 1-269
+third_party/DreamDojo/cosmos_predict2/_src/predict2/models/text2world_model.py
+  h_80ff63418ac64d 1-1135
+third_party/DreamDojo/cosmos_predict2/_src/predict2/models/text2world_model_rectified_flow.py
+  h_80ff63418ac64d 1-1270
+third_party/DreamDojo/cosmos_predict2/_src/predict2/models/text2world_wan2pt1_model.py
+  h_80ff63418ac64d 1-754
+third_party/DreamDojo/cosmos_predict2/_src/predict2/models/utils.py
+  h_80ff63418ac64d 1-209
+third_party/DreamDojo/cosmos_predict2/_src/predict2/models/video2world_model.py
+  h_80ff63418ac64d 1-335
+third_party/DreamDojo/cosmos_predict2/_src/predict2/models/video2world_model_rectified_flow.py
+  h_80ff63418ac64d 1-346
+third_party/DreamDojo/cosmos_predict2/_src/predict2/models/video2world_wan2pt1_model.py
+  h_80ff63418ac64d 1-54
+third_party/DreamDojo/cosmos_predict2/_src/predict2/modules/__init__.py
+  h_80ff63418ac64d 1-15
+third_party/DreamDojo/cosmos_predict2/_src/predict2/modules/denoiser_scaling.py
+  h_80ff63418ac64d 1-67
+third_party/DreamDojo/cosmos_predict2/_src/predict2/modules/neighborhood_attn.py
+  h_80ff63418ac64d 1-248
+third_party/DreamDojo/cosmos_predict2/_src/predict2/networks/__init__.py
+  h_80ff63418ac64d 1-15
+third_party/DreamDojo/cosmos_predict2/_src/predict2/networks/a2a_cp.py
+  h_80ff63418ac64d 1-226
+third_party/DreamDojo/cosmos_predict2/_src/predict2/networks/attention.py
+  h_80ff63418ac64d 1-185
+third_party/DreamDojo/cosmos_predict2/_src/predict2/networks/clip.py
+  h_80ff63418ac64d 1-592
+third_party/DreamDojo/cosmos_predict2/_src/predict2/networks/minimal_v1_lvg_dit.py
+  h_80ff63418ac64d 1-62
+third_party/DreamDojo/cosmos_predict2/_src/predict2/networks/minimal_v4_dit.py
+  h_80ff63418ac64d 1-1989
+third_party/DreamDojo/cosmos_predict2/_src/predict2/networks/model_weights_stats.py
+  h_80ff63418ac64d 1-64
+third_party/DreamDojo/cosmos_predict2/_src/predict2/networks/selective_activation_checkpoint.py
+  h_80ff63418ac64d 1-73
+third_party/DreamDojo/cosmos_predict2/_src/predict2/networks/wan2pt1.py
+  h_80ff63418ac64d 1-1029
+third_party/DreamDojo/cosmos_predict2/_src/predict2/networks/xlm_roberta.py
+  h_80ff63418ac64d 1-180
+third_party/DreamDojo/cosmos_predict2/_src/predict2/schedulers/rectified_flow.py
+  h_80ff63418ac64d 1-173
+third_party/DreamDojo/cosmos_predict2/_src/predict2/text_encoders/__init__.py
+  h_80ff63418ac64d 1-15
+third_party/DreamDojo/cosmos_predict2/_src/predict2/text_encoders/reason1.py
+  h_80ff63418ac64d 1-259
+third_party/DreamDojo/cosmos_predict2/_src/predict2/text_encoders/text_encoder.py
+  h_80ff63418ac64d 1-238
+third_party/DreamDojo/cosmos_predict2/_src/predict2/tokenizers/base_vae.py
+  h_80ff63418ac64d 1-462
+third_party/DreamDojo/cosmos_predict2/_src/predict2/tokenizers/cosmos.py
+  h_80ff63418ac64d 1-28
+third_party/DreamDojo/cosmos_predict2/_src/predict2/tokenizers/interface.py
+  h_80ff63418ac64d 1-98
+third_party/DreamDojo/cosmos_predict2/_src/predict2/tokenizers/wan2pt1.py
+  h_80ff63418ac64d 1-1064
+third_party/DreamDojo/cosmos_predict2/_src/predict2/tokenizers/wan2pt1_2d_plugins.py
+  h_80ff63418ac64d 1-930
+third_party/DreamDojo/cosmos_predict2/_src/predict2/tokenizers/wan2pt2.py
+  h_80ff63418ac64d 1-1133
+third_party/DreamDojo/cosmos_predict2/_src/predict2/utils/dtensor_helper.py
+  h_80ff63418ac64d 1-102
+third_party/DreamDojo/cosmos_predict2/_src/predict2/utils/flash_attention_jvp_triton.py
+  h_80ff63418ac64d 1-824
+third_party/DreamDojo/cosmos_predict2/_src/predict2/utils/fused_adam_dtensor.py
+  h_80ff63418ac64d 1-455
+third_party/DreamDojo/cosmos_predict2/_src/predict2/utils/kv_cache.py
+  h_80ff63418ac64d 1-367
+third_party/DreamDojo/cosmos_predict2/_src/predict2/utils/model_comp.py
+  h_80ff63418ac64d 1-133
+third_party/DreamDojo/cosmos_predict2/_src/predict2/utils/model_loader.py
+  h_80ff63418ac64d 1-394
+third_party/DreamDojo/cosmos_predict2/_src/predict2/utils/optim_instantiate.py
+  h_80ff63418ac64d 1-88
+third_party/DreamDojo/cosmos_predict2/_src/predict2/utils/test_helper.py
+  h_80ff63418ac64d 1-169
+third_party/DreamDojo/cosmos_predict2/_src/predict2/utils/tokenizer_benchmarking.py
+  h_80ff63418ac64d 1-35
+third_party/DreamDojo/cosmos_predict2/_src/reason1/__init__.py
+  h_80ff63418ac64d 1-15
+third_party/DreamDojo/cosmos_predict2/_src/reason1/configs/__init__.py
+  h_80ff63418ac64d 1-15
+third_party/DreamDojo/cosmos_predict2/_src/reason1/configs/default/model_config.py
+  h_80ff63418ac64d 1-323
+third_party/DreamDojo/cosmos_predict2/_src/reason1/configs/default/model_config_qwen.py
+  h_80ff63418ac64d 1-202
+third_party/DreamDojo/cosmos_predict2/_src/reason1/models/__init__.py
+  h_80ff63418ac64d 1-14
+third_party/DreamDojo/cosmos_predict2/_src/reason1/models/vlm_base.py
+  h_80ff63418ac64d 1-528
+third_party/DreamDojo/cosmos_predict2/_src/reason1/models/vlm_qwen.py
+  h_80ff63418ac64d 1-416
+third_party/DreamDojo/cosmos_predict2/_src/reason1/models/vlm_qwen_omni.py
+  h_80ff63418ac64d 1-436
+third_party/DreamDojo/cosmos_predict2/_src/reason1/networks/qwen2_5_vl.py
+  h_80ff63418ac64d 1-2230
+third_party/DreamDojo/cosmos_predict2/_src/reason1/networks/qwen2_vl.py
+  h_80ff63418ac64d 1-2176
+third_party/DreamDojo/cosmos_predict2/_src/reason1/parallelisms/__init__.py
+  h_80ff63418ac64d 1-14
+third_party/DreamDojo/cosmos_predict2/_src/reason1/parallelisms/dcp_checkpointer.py
+  h_80ff63418ac64d 1-489
+third_party/DreamDojo/cosmos_predict2/_src/reason1/parallelisms/metrics.py
+  h_80ff63418ac64d 1-228
+third_party/DreamDojo/cosmos_predict2/_src/reason1/parallelisms/optimizer.py
+  h_80ff63418ac64d 1-327
+third_party/DreamDojo/cosmos_predict2/_src/reason1/parallelisms/parallel_dims.py
+  h_80ff63418ac64d 1-138
+third_party/DreamDojo/cosmos_predict2/_src/reason1/parallelisms/parallelize_qwen.py
+  h_80ff63418ac64d 1-388
+third_party/DreamDojo/cosmos_predict2/_src/reason1/parallelisms/planner.py
+  h_80ff63418ac64d 1-64
+third_party/DreamDojo/cosmos_predict2/_src/reason1/parallelisms/torchtitan_utilts.py
+  h_80ff63418ac64d 1-412
+third_party/DreamDojo/cosmos_predict2/_src/reason1/tokenizer/__init__.py
+  h_80ff63418ac64d 1-14
+third_party/DreamDojo/cosmos_predict2/_src/reason1/tokenizer/processor.py
+  h_80ff63418ac64d 1-213
+third_party/DreamDojo/cosmos_predict2/_src/reason1/utils/checkpoint.py
+  h_80ff63418ac64d 1-109
+third_party/DreamDojo/cosmos_predict2/_src/reason1/utils/dcp_checkpointer.py
+  h_80ff63418ac64d 1-501
+third_party/DreamDojo/cosmos_predict2/_src/reason1/utils/distributed.py
+  h_80ff63418ac64d 1-49
+third_party/DreamDojo/cosmos_predict2/_src/reason1/utils/fused_adam.py
+  h_80ff63418ac64d 1-402
+third_party/DreamDojo/cosmos_predict2/_src/reason1/utils/load.py
+  h_80ff63418ac64d 1-183
+third_party/DreamDojo/cosmos_predict2/_src/reason1/utils/parallelism.py
+  h_80ff63418ac64d 1-56
+third_party/DreamDojo/cosmos_predict2/_src/reason1/utils/testing_utils.py
+  h_80ff63418ac64d 1-74
+third_party/DreamDojo/cosmos_predict2/_src/reason1/utils/video_preprocess.py
+  h_80ff63418ac64d 1-48
+third_party/DreamDojo/cosmos_predict2/action_conditioned.py
+  h_80ff63418ac64d 1-415
+third_party/DreamDojo/cosmos_predict2/action_conditioned_config.py
+  h_80ff63418ac64d 1-104
+third_party/DreamDojo/cosmos_predict2/config.py
+  h_80ff63418ac64d 1-491
+third_party/DreamDojo/cosmos_predict2/experiments/__init__.py
+  h_80ff63418ac64d 1-15
+third_party/DreamDojo/cosmos_predict2/experiments/base/__init__.py
+  h_80ff63418ac64d 1-15
+third_party/DreamDojo/cosmos_predict2/experiments/base/action.py
+  h_80ff63418ac64d 1-318
+third_party/DreamDojo/cosmos_predict2/inference.py
+  h_80ff63418ac64d 1-171
+third_party/DreamDojo/external/lam/model.py
+  h_80ff63418ac64d 1-152
+third_party/DreamDojo/external/lam/modules/__init__.py
+  h_80ff63418ac64d 1
+third_party/DreamDojo/external/lam/modules/blocks.py
+  h_80ff63418ac64d 1-238
+third_party/DreamDojo/external/lam/modules/embeddings.py
+  h_80ff63418ac64d 1-239
+third_party/DreamDojo/external/lam/modules/lam.py
+  h_80ff63418ac64d 1-84
+third_party/DreamDojo/external/lam_project/config/lam_0.yaml
+  h_80ff63418ac64d 1-54
+third_party/DreamDojo/external/lam_project/lam/dataset.py
+  h_80ff63418ac64d 1-484
+third_party/DreamDojo/external/lam_project/lam/model.py
+  h_80ff63418ac64d 1-156
+third_party/DreamDojo/external/lam_project/lam/modules/__init__.py
+  h_80ff63418ac64d 1
+third_party/DreamDojo/external/lam_project/lam/modules/blocks.py
+  h_80ff63418ac64d 1-328
+third_party/DreamDojo/external/lam_project/lam/modules/embeddings.py
+  h_80ff63418ac64d 1-239
+third_party/DreamDojo/external/lam_project/lam/modules/lam.py
+  h_80ff63418ac64d 1-110
+third_party/DreamDojo/external/lam_project/main.py
+  h_80ff63418ac64d 1-10
+third_party/DreamDojo/external/lam_project/osmo_launch.py
+  h_80ff63418ac64d 1-58
+third_party/DreamDojo/external/lam_project/ray_launch.py
+  h_80ff63418ac64d 1-137
+third_party/DreamDojo/groot_dreams/__init__.py
+  h_80ff63418ac64d 1-14
+third_party/DreamDojo/groot_dreams/data/__init__.py
+  h_80ff63418ac64d 1-14
+third_party/DreamDojo/groot_dreams/data/dataset.py
+  h_80ff63418ac64d 1-1098
+third_party/DreamDojo/groot_dreams/data/dataset_mano.py
+  h_80ff63418ac64d 1-561
+third_party/DreamDojo/groot_dreams/data/dataset_video.py
+  h_80ff63418ac64d 1-169
+third_party/DreamDojo/groot_dreams/data/embodiment_tags.py
+  h_80ff63418ac64d 1-8
+third_party/DreamDojo/groot_dreams/data/schema.py
+  h_80ff63418ac64d 1-207
+third_party/DreamDojo/groot_dreams/data/transform/__init__.py
+  h_80ff63418ac64d 1-26
+third_party/DreamDojo/groot_dreams/data/transform/base.py
+  h_80ff63418ac64d 1-119
+third_party/DreamDojo/groot_dreams/data/transform/concat.py
+  h_80ff63418ac64d 1-200
+third_party/DreamDojo/groot_dreams/data/transform/state_action.py
+  h_80ff63418ac64d 1-595
+third_party/DreamDojo/groot_dreams/data/transform/video.py
+  h_80ff63418ac64d 1-575
+third_party/DreamDojo/groot_dreams/dataloader.py
+  h_80ff63418ac64d 1-234
+third_party/DreamDojo/groot_dreams/groot_configs.py
+  h_80ff63418ac64d 1-207
+third_party/DreamDojo/groot_dreams/utils/__init__.py
+  h_80ff63418ac64d 1-14
+third_party/DreamDojo/groot_dreams/utils/video.py
+  h_80ff63418ac64d 1-181
+third_party/DreamDojo/packages/cosmos-cuda/cosmos_cuda/__about__.py
+  h_80ff63418ac64d 1-16
+third_party/DreamDojo/packages/cosmos-cuda/cosmos_cuda/__init__.py
+  h_80ff63418ac64d 1-16
+third_party/DreamDojo/packages/cosmos-oss/bin/license.txt
+  h_80ff63418ac64d 1-14
+third_party/DreamDojo/packages/cosmos-oss/conftest.py
+  h_80ff63418ac64d 1-248
+third_party/DreamDojo/packages/cosmos-oss/cosmos_oss/__about__.py
+  h_80ff63418ac64d 1-16
+third_party/DreamDojo/packages/cosmos-oss/cosmos_oss/__init__.py
+  h_80ff63418ac64d 1-32
+third_party/DreamDojo/packages/cosmos-oss/cosmos_oss/fixtures/__init__.py
+  h_80ff63418ac64d 1-15
+third_party/DreamDojo/packages/cosmos-oss/cosmos_oss/fixtures/script.py
+  h_80ff63418ac64d 1-184
+third_party/DreamDojo/packages/cosmos-oss/cosmos_oss/init.py
+  h_80ff63418ac64d 1-178
+third_party/DreamDojo/packages/cosmos-oss/cosmos_oss/scripts/__init__.py
+  h_80ff63418ac64d 1-15
+third_party/DreamDojo/packages/cosmos-oss/cosmos_oss/scripts/train.py
+  h_80ff63418ac64d 1-116
+third_party/DreamDojo/packages/cosmos-oss/scripts/check_environment.py
+  h_80ff63418ac64d 1-167
+third_party/DreamDojo/packages/cosmos-oss/scripts/train.py
+  h_80ff63418ac64d 1-19
+third_party/DreamDojo/shared_meta/AgiBot_modality.json
+  h_80ff63418ac64d 1-163
+third_party/DreamDojo/shared_meta/AgiBot_stats.json
+  h_80ff63418ac64d 1-382
+third_party/cowtracker/LICENSE
+  h_80ff63418ac64d 1-124
+third_party/cowtracker/cowtracker/__init__.py
+  h_80ff63418ac64d 1-23
+third_party/cowtracker/cowtracker/heads/__init__.py
+  h_80ff63418ac64d 1-14
+third_party/cowtracker/cowtracker/heads/feature_extractor.py
+  h_80ff63418ac64d 1-100
+third_party/cowtracker/cowtracker/heads/tracking_head.py
+  h_80ff63418ac64d 1-243
+third_party/cowtracker/cowtracker/inference/__init__.py
+  h_80ff63418ac64d 1-12
+third_party/cowtracker/cowtracker/inference/windowed.py
+  h_80ff63418ac64d 1-144
+third_party/cowtracker/cowtracker/layers/__init__.py
+  h_80ff63418ac64d 1-26
+third_party/cowtracker/cowtracker/layers/dpt_head.py
+  h_80ff63418ac64d 1-173
+third_party/cowtracker/cowtracker/layers/patch_embed.py
+  h_80ff63418ac64d 1-90
+third_party/cowtracker/cowtracker/layers/resnet_deconv.py
+  h_80ff63418ac64d 1-61
+third_party/cowtracker/cowtracker/layers/temporal_attention.py
+  h_80ff63418ac64d 1-307
+third_party/cowtracker/cowtracker/layers/video_transformer.py
+  h_80ff63418ac64d 1-411
+third_party/cowtracker/cowtracker/models/__init__.py
+  h_80ff63418ac64d 1-23
+third_party/cowtracker/cowtracker/models/cowtracker.py
+  h_80ff63418ac64d 1-228
+third_party/cowtracker/cowtracker/models/cowtracker_windowed.py
+  h_80ff63418ac64d 1-218
+third_party/cowtracker/cowtracker/thirdparty/DepthAnythingV2/LICENSE
+  h_80ff63418ac64d 1-201
+third_party/cowtracker/cowtracker/thirdparty/DepthAnythingV2/app.py
+  h_80ff63418ac64d 1-88
+third_party/cowtracker/cowtracker/thirdparty/DepthAnythingV2/depth_anything_v2/dinov2.py
+  h_80ff63418ac64d 1-415
+third_party/cowtracker/cowtracker/thirdparty/DepthAnythingV2/depth_anything_v2/dinov2_layers/__init__.py
+  h_80ff63418ac64d 1-11
+third_party/cowtracker/cowtracker/thirdparty/DepthAnythingV2/depth_anything_v2/dinov2_layers/attention.py
+  h_80ff63418ac64d 1-83
+third_party/cowtracker/cowtracker/thirdparty/DepthAnythingV2/depth_anything_v2/dinov2_layers/block.py
+  h_80ff63418ac64d 1-252
+third_party/cowtracker/cowtracker/thirdparty/DepthAnythingV2/depth_anything_v2/dinov2_layers/drop_path.py
+  h_80ff63418ac64d 1-35
+third_party/cowtracker/cowtracker/thirdparty/DepthAnythingV2/depth_anything_v2/dinov2_layers/layer_scale.py
+  h_80ff63418ac64d 1-28
+third_party/cowtracker/cowtracker/thirdparty/DepthAnythingV2/depth_anything_v2/dinov2_layers/mlp.py
+  h_80ff63418ac64d 1-41
+third_party/cowtracker/cowtracker/thirdparty/DepthAnythingV2/depth_anything_v2/dinov2_layers/patch_embed.py
+  h_80ff63418ac64d 1-89
+third_party/cowtracker/cowtracker/thirdparty/DepthAnythingV2/depth_anything_v2/dinov2_layers/swiglu_ffn.py
+  h_80ff63418ac64d 1-63
+third_party/cowtracker/cowtracker/thirdparty/DepthAnythingV2/depth_anything_v2/dpt.py
+  h_80ff63418ac64d 1-221
+third_party/cowtracker/cowtracker/thirdparty/DepthAnythingV2/depth_anything_v2/util/blocks.py
+  h_80ff63418ac64d 1-148
+third_party/cowtracker/cowtracker/thirdparty/DepthAnythingV2/depth_anything_v2/util/transform.py
+  h_80ff63418ac64d 1-158
+third_party/cowtracker/cowtracker/thirdparty/DepthAnythingV2/metric_depth/dataset/hypersim.py
+  h_80ff63418ac64d 1-74
+third_party/cowtracker/cowtracker/thirdparty/DepthAnythingV2/metric_depth/dataset/kitti.py
+  h_80ff63418ac64d 1-57
+third_party/cowtracker/cowtracker/thirdparty/DepthAnythingV2/metric_depth/dataset/transform.py
+  h_80ff63418ac64d 1-277
+third_party/cowtracker/cowtracker/thirdparty/DepthAnythingV2/metric_depth/dataset/vkitti2.py
+  h_80ff63418ac64d 1-54
+third_party/cowtracker/cowtracker/thirdparty/DepthAnythingV2/metric_depth/depth_anything_v2/dinov2.py
+  h_80ff63418ac64d 1-415
+third_party/cowtracker/cowtracker/thirdparty/DepthAnythingV2/metric_depth/depth_anything_v2/dinov2_layers/__init__.py
+  h_80ff63418ac64d 1-11
+third_party/cowtracker/cowtracker/thirdparty/DepthAnythingV2/metric_depth/depth_anything_v2/dinov2_layers/attention.py
+  h_80ff63418ac64d 1-83
+third_party/cowtracker/cowtracker/thirdparty/DepthAnythingV2/metric_depth/depth_anything_v2/dinov2_layers/block.py
+  h_80ff63418ac64d 1-252
+third_party/cowtracker/cowtracker/thirdparty/DepthAnythingV2/metric_depth/depth_anything_v2/dinov2_layers/drop_path.py
+  h_80ff63418ac64d 1-35
+third_party/cowtracker/cowtracker/thirdparty/DepthAnythingV2/metric_depth/depth_anything_v2/dinov2_layers/layer_scale.py
+  h_80ff63418ac64d 1-28
+third_party/cowtracker/cowtracker/thirdparty/DepthAnythingV2/metric_depth/depth_anything_v2/dinov2_layers/mlp.py
+  h_80ff63418ac64d 1-41
+third_party/cowtracker/cowtracker/thirdparty/DepthAnythingV2/metric_depth/depth_anything_v2/dinov2_layers/patch_embed.py
+  h_80ff63418ac64d 1-89
+third_party/cowtracker/cowtracker/thirdparty/DepthAnythingV2/metric_depth/depth_anything_v2/dinov2_layers/swiglu_ffn.py
+  h_80ff63418ac64d 1-63
+third_party/cowtracker/cowtracker/thirdparty/DepthAnythingV2/metric_depth/depth_anything_v2/dpt.py
+  h_80ff63418ac64d 1-222
+third_party/cowtracker/cowtracker/thirdparty/DepthAnythingV2/metric_depth/depth_anything_v2/util/blocks.py
+  h_80ff63418ac64d 1-148
+third_party/cowtracker/cowtracker/thirdparty/DepthAnythingV2/metric_depth/depth_anything_v2/util/transform.py
+  h_80ff63418ac64d 1-158
+third_party/cowtracker/cowtracker/thirdparty/DepthAnythingV2/metric_depth/depth_to_pointcloud.py
+  h_80ff63418ac64d 1-114
+third_party/cowtracker/cowtracker/thirdparty/DepthAnythingV2/metric_depth/run.py
+  h_80ff63418ac64d 1-81
+third_party/cowtracker/cowtracker/thirdparty/DepthAnythingV2/metric_depth/train.py
+  h_80ff63418ac64d 1-212
+third_party/cowtracker/cowtracker/thirdparty/DepthAnythingV2/metric_depth/util/dist_helper.py
+  h_80ff63418ac64d 1-41
+third_party/cowtracker/cowtracker/thirdparty/DepthAnythingV2/metric_depth/util/loss.py
+  h_80ff63418ac64d 1-16
+third_party/cowtracker/cowtracker/thirdparty/DepthAnythingV2/metric_depth/util/metric.py
+  h_80ff63418ac64d 1-26
+third_party/cowtracker/cowtracker/thirdparty/DepthAnythingV2/metric_depth/util/utils.py
+  h_80ff63418ac64d 1-26
+third_party/cowtracker/cowtracker/thirdparty/DepthAnythingV2/run.py
+  h_80ff63418ac64d 1-73
+third_party/cowtracker/cowtracker/thirdparty/DepthAnythingV2/run_video.py
+  h_80ff63418ac64d 1-92
+third_party/cowtracker/cowtracker/thirdparty/__init__.py
+  h_80ff63418ac64d 1-19
+third_party/cowtracker/cowtracker/thirdparty/vggt/LICENSE.txt
+  h_80ff63418ac64d 1-115
+third_party/cowtracker/cowtracker/thirdparty/vggt/vggt/dependency/__init__.py
+  h_80ff63418ac64d 1-3
+third_party/cowtracker/cowtracker/thirdparty/vggt/vggt/dependency/distortion.py
+  h_80ff63418ac64d 1-182
+third_party/cowtracker/cowtracker/thirdparty/vggt/vggt/dependency/np_to_pycolmap.py
+  h_80ff63418ac64d 1-320
+third_party/cowtracker/cowtracker/thirdparty/vggt/vggt/dependency/projection.py
+  h_80ff63418ac64d 1-228
+third_party/cowtracker/cowtracker/thirdparty/vggt/vggt/dependency/track_modules/base_track_predictor.py
+  h_80ff63418ac64d 1-190
+third_party/cowtracker/cowtracker/thirdparty/vggt/vggt/dependency/track_modules/blocks.py
+  h_80ff63418ac64d 1-329
+third_party/cowtracker/cowtracker/thirdparty/vggt/vggt/dependency/track_modules/modules.py
+  h_80ff63418ac64d 1-202
+third_party/cowtracker/cowtracker/thirdparty/vggt/vggt/dependency/track_modules/track_refine.py
+  h_80ff63418ac64d 1-419
+third_party/cowtracker/cowtracker/thirdparty/vggt/vggt/dependency/track_modules/utils.py
+  h_80ff63418ac64d 1-216
+third_party/cowtracker/cowtracker/thirdparty/vggt/vggt/dependency/track_predict.py
+  h_80ff63418ac64d 1-326
+third_party/cowtracker/cowtracker/thirdparty/vggt/vggt/dependency/vggsfm_tracker.py
+  h_80ff63418ac64d 1-124
+third_party/cowtracker/cowtracker/thirdparty/vggt/vggt/dependency/vggsfm_utils.py
+  h_80ff63418ac64d 1-305
+third_party/cowtracker/cowtracker/thirdparty/vggt/vggt/heads/camera_head.py
+  h_80ff63418ac64d 1-149
+third_party/cowtracker/cowtracker/thirdparty/vggt/vggt/heads/dpt_head.py
+  h_80ff63418ac64d 1-484
+third_party/cowtracker/cowtracker/thirdparty/vggt/vggt/heads/head_act.py
+  h_80ff63418ac64d 1-125
+third_party/cowtracker/cowtracker/thirdparty/vggt/vggt/heads/track_head.py
+  h_80ff63418ac64d 1-104
+third_party/cowtracker/cowtracker/thirdparty/vggt/vggt/heads/track_modules/__init__.py
+  h_80ff63418ac64d 1-5
+third_party/cowtracker/cowtracker/thirdparty/vggt/vggt/heads/track_modules/base_track_predictor.py
+  h_80ff63418ac64d 1-209
+third_party/cowtracker/cowtracker/thirdparty/vggt/vggt/heads/track_modules/blocks.py
+  h_80ff63418ac64d 1-236
+third_party/cowtracker/cowtracker/thirdparty/vggt/vggt/heads/track_modules/modules.py
+  h_80ff63418ac64d 1-204
+third_party/cowtracker/cowtracker/thirdparty/vggt/vggt/heads/track_modules/utils.py
+  h_80ff63418ac64d 1-223
+third_party/cowtracker/cowtracker/thirdparty/vggt/vggt/heads/utils.py
+  h_80ff63418ac64d 1-109
+third_party/cowtracker/cowtracker/thirdparty/vggt/vggt/layers/__init__.py
+  h_80ff63418ac64d 1-11
+third_party/cowtracker/cowtracker/thirdparty/vggt/vggt/layers/attention.py
+  h_80ff63418ac64d 1-93
+third_party/cowtracker/cowtracker/thirdparty/vggt/vggt/layers/block.py
+  h_80ff63418ac64d 1-247
+third_party/cowtracker/cowtracker/thirdparty/vggt/vggt/layers/drop_path.py
+  h_80ff63418ac64d 1-34
+third_party/cowtracker/cowtracker/thirdparty/vggt/vggt/layers/layer_scale.py
+  h_80ff63418ac64d 1-22
+third_party/cowtracker/cowtracker/thirdparty/vggt/vggt/layers/mlp.py
+  h_80ff63418ac64d 1-40
+third_party/cowtracker/cowtracker/thirdparty/vggt/vggt/layers/patch_embed.py
+  h_80ff63418ac64d 1-85
+third_party/cowtracker/cowtracker/thirdparty/vggt/vggt/layers/rope.py
+  h_80ff63418ac64d 1-188
+third_party/cowtracker/cowtracker/thirdparty/vggt/vggt/layers/swiglu_ffn.py
+  h_80ff63418ac64d 1-67
+third_party/cowtracker/cowtracker/thirdparty/vggt/vggt/layers/vision_transformer.py
+  h_80ff63418ac64d 1-397
+third_party/cowtracker/cowtracker/thirdparty/vggt/vggt/models/aggregator.py
+  h_80ff63418ac64d 1-338
+third_party/cowtracker/cowtracker/thirdparty/vggt/vggt/models/vggt.py
+  h_80ff63418ac64d 1-97
+third_party/cowtracker/cowtracker/thirdparty/vggt/vggt/utils/geometry.py
+  h_80ff63418ac64d 1-324
+third_party/cowtracker/cowtracker/thirdparty/vggt/vggt/utils/helper.py
+  h_80ff63418ac64d 1-60
+third_party/cowtracker/cowtracker/thirdparty/vggt/vggt/utils/load_fn.py
+  h_80ff63418ac64d 1-230
+third_party/cowtracker/cowtracker/thirdparty/vggt/vggt/utils/pose_enc.py
+  h_80ff63418ac64d 1-124
+third_party/cowtracker/cowtracker/thirdparty/vggt/vggt/utils/rotation.py
+  h_80ff63418ac64d 1-132
+third_party/cowtracker/cowtracker/thirdparty/vggt/vggt/utils/visual_track.py
+  h_80ff63418ac64d 1-239
+third_party/cowtracker/cowtracker/thirdparty/vggt/visual_util.py
+  h_80ff63418ac64d 1-457
+third_party/cowtracker/cowtracker/utils/__init__.py
+  h_80ff63418ac64d 1-32
+third_party/cowtracker/cowtracker/utils/ops.py
+  h_80ff63418ac64d 1-151
+third_party/cowtracker/cowtracker/utils/padding.py
+  h_80ff63418ac64d 1-168
+third_party/cowtracker/cowtracker/utils/visualization.py
+  h_80ff63418ac64d 1-229
+third_party/sam3/LICENSE
+  h_80ff63418ac64d 1-61
+third_party/sam3/sam3/__init__.py
+  h_80ff63418ac64d 1-9
+third_party/sam3/sam3/logger.py
+  h_80ff63418ac64d 1-56
+third_party/sam3/sam3/model/__init__.py
+  h_80ff63418ac64d 1-3
+third_party/sam3/sam3/model/act_ckpt_utils.py
+  h_80ff63418ac64d 1-116
+third_party/sam3/sam3/model/box_ops.py
+  h_80ff63418ac64d 1-219
+third_party/sam3/sam3/model/data_misc.py
+  h_80ff63418ac64d 1-268
+third_party/sam3/sam3/model/decoder.py
+  h_80ff63418ac64d 1-1375
+third_party/sam3/sam3/model/edt.py
+  h_80ff63418ac64d 1-175
+third_party/sam3/sam3/model/encoder.py
+  h_80ff63418ac64d 1-596
+third_party/sam3/sam3/model/geometry_encoders.py
+  h_80ff63418ac64d 1-838
+third_party/sam3/sam3/model/io_utils.py
+  h_80ff63418ac64d 1-756
+third_party/sam3/sam3/model/maskformer_segmentation.py
+  h_80ff63418ac64d 1-337
+third_party/sam3/sam3/model/memory.py
+  h_80ff63418ac64d 1-209
+third_party/sam3/sam3/model/model_misc.py
+  h_80ff63418ac64d 1-1105
+third_party/sam3/sam3/model/multiplex_mask_decoder.py
+  h_80ff63418ac64d 1-470
+third_party/sam3/sam3/model/multiplex_utils.py
+  h_80ff63418ac64d 1-538
+third_party/sam3/sam3/model/necks.py
+  h_80ff63418ac64d 1-269
+third_party/sam3/sam3/model/position_encoding.py
+  h_80ff63418ac64d 1-132
+third_party/sam3/sam3/model/sam1_task_predictor.py
+  h_80ff63418ac64d 1-457
+third_party/sam3/sam3/model/sam3_base_predictor.py
+  h_80ff63418ac64d 1-489
+third_party/sam3/sam3/model/sam3_image.py
+  h_80ff63418ac64d 1-908
+third_party/sam3/sam3/model/sam3_multiplex_base.py
+  h_80ff63418ac64d 1-2858
+third_party/sam3/sam3/model/sam3_multiplex_detector.py
+  h_80ff63418ac64d 1-943
+third_party/sam3/sam3/model/sam3_multiplex_detector_utils.py
+  h_80ff63418ac64d 1-369
+third_party/sam3/sam3/model/sam3_multiplex_tracking.py
+  h_80ff63418ac64d 1-3431
+third_party/sam3/sam3/model/sam3_multiplex_video_predictor.py
+  h_80ff63418ac64d 1-63
+third_party/sam3/sam3/model/sam3_tracker_base.py
+  h_80ff63418ac64d 1-1185
+third_party/sam3/sam3/model/sam3_tracker_utils.py
+  h_80ff63418ac64d 1-438
+third_party/sam3/sam3/model/sam3_tracking_predictor.py
+  h_80ff63418ac64d 1-1369
+third_party/sam3/sam3/model/sam3_video_base.py
+  h_80ff63418ac64d 1-1999
+third_party/sam3/sam3/model/sam3_video_inference.py
+  h_80ff63418ac64d 1-1712
+third_party/sam3/sam3/model/sam3_video_predictor.py
+  h_80ff63418ac64d 1-331
+third_party/sam3/sam3/model/text_encoder_ve.py
+  h_80ff63418ac64d 1-330
+third_party/sam3/sam3/model/tokenizer_ve.py
+  h_80ff63418ac64d 1-255
+third_party/sam3/sam3/model/utils/__init__.py
+  h_80ff63418ac64d 1-7
+third_party/sam3/sam3/model/utils/misc.py
+  h_80ff63418ac64d 1-79
+third_party/sam3/sam3/model/utils/sam1_utils.py
+  h_80ff63418ac64d 1-121
+third_party/sam3/sam3/model/utils/sam2_utils.py
+  h_80ff63418ac64d 1-235
+third_party/sam3/sam3/model/video_tracking_multiplex.py
+  h_80ff63418ac64d 1-3655
+third_party/sam3/sam3/model/video_tracking_multiplex_demo.py
+  h_80ff63418ac64d 1-3476
+third_party/sam3/sam3/model/vitdet.py
+  h_80ff63418ac64d 1-1032
+third_party/sam3/sam3/model/vl_combiner.py
+  h_80ff63418ac64d 1-430
+third_party/sam3/sam3/model_builder.py
+  h_80ff63418ac64d 1-1318
+third_party/sam3/sam3/perflib/__init__.py
+  h_80ff63418ac64d 1-10
+third_party/sam3/sam3/perflib/compile.py
+  h_80ff63418ac64d 1-123
+third_party/sam3/sam3/perflib/connected_components.py
+  h_80ff63418ac64d 1-86
+third_party/sam3/sam3/perflib/fa3.py
+  h_80ff63418ac64d 1-29
+third_party/sam3/sam3/perflib/fused.py
+  h_80ff63418ac64d 1-25
+third_party/sam3/sam3/perflib/iou.py
+  h_80ff63418ac64d 1-38
+third_party/sam3/sam3/perflib/masks_ops.py
+  h_80ff63418ac64d 1-72
+third_party/sam3/sam3/perflib/nms.py
+  h_80ff63418ac64d 1-92
+third_party/sam3/sam3/perflib/triton/connected_components.py
+  h_80ff63418ac64d 1-470
+third_party/sam3/sam3/perflib/triton/nms.py
+  h_80ff63418ac64d 1-126
+third_party/sam3/sam3/sam/__init__.py
+  h_80ff63418ac64d 1-6
+third_party/sam3/sam3/sam/common.py
+  h_80ff63418ac64d 1-41
+third_party/sam3/sam3/sam/mask_decoder.py
+  h_80ff63418ac64d 1-321
+third_party/sam3/sam3/sam/prompt_encoder.py
+  h_80ff63418ac64d 1-245
+third_party/sam3/sam3/sam/rope.py
+  h_80ff63418ac64d 1-163
+third_party/sam3/sam3/sam/transformer.py
+  h_80ff63418ac64d 1-359
+third_party/sam3/sam3/train/__init__.py
+  h_80ff63418ac64d 1-3
+third_party/sam3/sam3/train/data/__init__.py
+  h_80ff63418ac64d 1-3
+third_party/sam3/sam3/train/data/coco_json_loaders.py
+  h_80ff63418ac64d 1-467
+third_party/sam3/sam3/train/data/collator.py
+  h_80ff63418ac64d 1-361
+third_party/sam3/sam3/train/data/sam3_image_dataset.py
+  h_80ff63418ac64d 1-529
+third_party/sam3/sam3/train/masks_ops.py
+  h_80ff63418ac64d 1-290
+third_party/sam3/sam3/train/matcher.py
+  h_80ff63418ac64d 1-807
+utils/__init__.py
+  h_80ff63418ac64d 1-131
+utils/data_utils.py
+  h_80ff63418ac64d 1-387
+utils/geometry_utils.py
+  h_80ff63418ac64d 1-27
+utils/get_ray_maps.py
+  h_80ff63418ac64d 1-21
+utils/get_traj_maps.py
+  h_80ff63418ac64d 1-167
+utils/model_utils.py
+  h_80ff63418ac64d 1-194
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "758b5ab1fc24dee93c4a1cc8ec01b8f47caab926",
+  "prompts": {},
+  "humans": {
+    "h_80ff63418ac64d": {
+      "author": "默擎 <lihaobo.lhb@antgroup.com>"
+    }
+  }
+}
