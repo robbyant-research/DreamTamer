@@ -1,0 +1,24 @@
+CITATION.cff
+  s_0e9b5eb5bb5c8d::t_352966552a2952 18-20
+README.md
+  s_0e9b5eb5bb5c8d::t_352966552a2952 5-10,110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "0067f55e14bebb3d9aed9a48f83d9f1d84af1b63",
+  "prompts": {},
+  "sessions": {
+    "s_0e9b5eb5bb5c8d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a291f4-c663-7b33-ac1b-51bc504a829f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "默擎 <lihaobo.lhb@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_352966552a2952": 9
+  }
+}
