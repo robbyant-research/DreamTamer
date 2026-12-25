@@ -1,0 +1,19 @@
+README.md
+  s_0e9b5eb5bb5c8d::t_65c991b40be38f 13,109-116
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "2eb92363a0dee5b0b46031589df728fe56ab81aa",
+  "prompts": {},
+  "sessions": {
+    "s_0e9b5eb5bb5c8d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a291f4-c663-7b33-ac1b-51bc504a829f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "默擎 <lihaobo.lhb@antgroup.com>"
+    }
+  }
+}
