@@ -1,0 +1,113 @@
+backend: dreamdojo
+model:
+  checkpoint: ${DREAMDOJO_CHECKPOINT}
+  experiment_name: dreamdojo_2b_480_640_agibot
+  denoise_steps: 35
+  lora_rank: 64
+  lora_alpha: 64
+  train_action_lora: true
+  attention_backend: torch
+  load_lam: false
+  seed: 20260909
+  branch_transition: full_resample
+dataset:
+  name: agibot_dreamdojo
+  manifest: ${TRAIN_MANIFEST}
+validation:
+  manifest: ${VAL_MANIFEST}
+  every: 50
+  cases: 64
+  seeds: [12345678, 630697565, 1053810724, 290123862]
+sampling:
+  mode: fixed
+  eta: 0.1
+  indices:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  - 11
+  - 12
+  - 13
+  - 14
+  - 15
+  - 16
+  - 17
+  - 18
+  - 19
+  - 20
+  - 21
+  - 22
+  - 23
+  - 24
+  - 25
+  probabilities:
+  - 0.10711730908176352
+  - 0.08984953924866633
+  - 0.0603354097916869
+  - 0.076212180900062
+  - 0.0697554710637689
+  - 0.06450947572488597
+  - 0.060680448076679924
+  - 0.04396806265388958
+  - 0.046737914091889196
+  - 0.04068777179749337
+  - 0.03693394540249066
+  - 0.03295331542062955
+  - 0.03161388701008564
+  - 0.02736748813791095
+  - 0.021828512255925196
+  - 0.02210611303911911
+  - 0.024724028084205193
+  - 0.02158437575086286
+  - 0.01855669110488712
+  - 0.018269578335221887
+  - 0.017554904142595848
+  - 0.014871145060015854
+  - 0.01343709946351793
+  - 0.01409323097377577
+  - 0.012409243209775253
+  - 0.01184286017819554
+  scale_correction: true
+  noise_weighting: true
+training:
+  optimizer: adam
+  group_size: 16
+  downside_scale: 200.0
+  variance_lambda: 50.0
+  advantage_clip: 5.0
+  conditions_per_step: 16
+  seed: 20260909
+  learning_rate: 4.0e-05
+  clip_range: 0.2
+  kl_beta: 0.1
+  max_steps: 1000
+  chunks: [1, 4]
+  save_every: 50
+reward:
+  fdce_gt_cache_dir: ~/.cache/dreamtamer/fdce
+  mode: multiview
+  precision: fp32
+  cameras:
+  - head
+  future_start: 4
+  future_end: 12
+  mean_weight: 1.0
+  worst_weight: 0.0
+  dynamics_weight: 0.6
+  visual_weight: 0.4
+  fdce_scale: 100.0
+  dynamics_camera: head
+  anchors: 16
+  anchor_frame: 3
+  min_visible_fraction: 0.8
+  min_common_tracks: 4
+  sam3_checkpoint: ${SAM3_CHECKPOINT}
+  cowtracker_checkpoint: ${COWTRACKER_CHECKPOINT}

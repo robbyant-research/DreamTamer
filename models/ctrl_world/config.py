@@ -1,0 +1,23 @@
+class wm_args:
+    pretrained_model_path = None
+    clip_model_path = None
+    dataset_root_path = 'dataset_example'
+    dataset_names = 'droid_subset'
+    dataset_meta_info_path = 'dataset_meta_info'
+    dataset_cfgs = dataset_names
+    prob = [1.0]
+    annotation_name = 'annotation'
+    down_sample = 3
+    motion_bucket_id = 127
+    fps = 7
+    decode_chunk_size = 7
+    width = 320
+    height = 192
+    num_frames = 5
+    num_history = 6
+    action_dim = 7
+    text_cond = True
+    frame_level_cond = True
+    his_cond_zero = False
+    pred_step = 5
+    history_idx = [0, 0, -12, -9, -6, -3]

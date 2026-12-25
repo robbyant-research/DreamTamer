@@ -1,0 +1,19 @@
+{
+  "condition_id": "roboarena_81a85b7c_F",
+  "paper_figure": "ctrlworld_comparison_2.pdf",
+  "conditioning": "rgb",
+  "action_format": "raw_cartesian_xyz_euler_gripper",
+  "fps": 10,
+  "frames": 111,
+  "text": "Put the food on the plate.",
+  "session_id": "81a85b7c-3fa8-4476-b464-597b9229ea8b",
+  "policy": "paligemma_fast_specialist_droid",
+  "source_control_hz": 10,
+  "prepared_input_sha256": "7d4b0bf545e37340ccfbaf5861e18c9cca9054e891cae99e7e366ecaf3418c9c",
+  "sha256": {
+    "actions.npy": "2e37c3d659137f86ffc0188f57a14a33026bb96e1f7257923687344d0ecde623",
+    "external_1.png": "c7bb53b56ba73fd512217053fc1fc6178d4f09f76dea4daf16c4d8e44b2d4950",
+    "external_2.png": "003aa8c8861d787e2bc2ef32db1c0072b54103995a74448e6b55ea4dad330595",
+    "wrist.png": "af944c78ed59fb28e6c304a5b734c6f2ddaadad04298e9b768a400556187443c"
+  }
+}

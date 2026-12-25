@@ -1,0 +1,27 @@
+# Modified for the DreamTamer release. Upstream reference: NVIDIA DreamDojo 02f119b.
+job:
+  project: dreamdojo
+  group: exp1201
+  name: agibot
+
+trainer:
+  grad_accum_iter: 1
+  callbacks:
+    every_n_sample_reg:
+      every_n: 1000
+      fps: 5
+    every_n_sample_ema:
+      every_n: 1000
+      fps: 5
+
+model_parallel:
+  context_parallel_size: 1
+
+model:
+  config:
+    state_t: 4  # 1 + 12 // 4
+    net:
+      action_dim: 384
+      temporal_compression_ratio: 4
+      num_action_per_chunk: 12
+      zero_init_action_embedder: false

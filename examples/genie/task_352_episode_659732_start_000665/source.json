@@ -1,0 +1,28 @@
+{
+  "condition_id": "task_352_episode_659732_start_000665",
+  "task_id": 352,
+  "raw_episode_id": 659732,
+  "start": 665,
+  "length": 204,
+  "source_repo": "raw_agibotworld_task_352",
+  "task_text": [
+    "Open the fridge to get food.",
+    "A robot is placed in front of the refrigerator, with the refrigerator door closed."
+  ],
+  "gripper_convention": "raw_state_effector_position; native renderer divides by 120",
+  "input_mode": "first_frame_repeated_4",
+  "sha256": {
+    "actions.npy": "b7725c882b598496800b6c8fb1e99ad3b9824b2d411f6f10f819cef7c3c93022",
+    "extrinsic_head.npy": "ce9b278c52ac3d3816eaba884467627165fb9ebbf41318975459ae7528c57757",
+    "extrinsic_hand_left.npy": "9d448ce48b67a4f1f502bd8e072503186b603c55de223c15fd3bb55095b1974e",
+    "extrinsic_hand_right.npy": "e94a62671c59dd783bd3a84b2974542ae1e6bb2a759b2bd086b3f176ae863128",
+    "intrinsic_head.npy": "e1bb768ca07e13268b473b257df41912a7a2788af6e9fc021d1c536562b8067c",
+    "intrinsic_hand_left.npy": "0ea4c68cbefa6dc00d84c90a522183e1aa4cad8c8d1cbe2a9226b0ffc8c04476",
+    "intrinsic_hand_right.npy": "a2914b9d04be7c91552cc6473b94eb04a09c7ca5bd76819ea405c9ca7caaccfd",
+    "head_color/0.png": "1d11489873ae7c7c1f121b76d0e02043094446f8aed4cdbea8630f975ba03cb8",
+    "hand_left_color/0.png": "0e232a6675b4bb974ccbb5800e4788b3edd9eb79e624e52677c8c55e4dafa62f",
+    "hand_right_color/0.png": "93ba7b95af3ad89e11a7c1b148dda432d69d631a6d1cf2b943052aab4ac81fb2"
+  },
+  "rollouts": 8,
+  "source_fps": 30
+}

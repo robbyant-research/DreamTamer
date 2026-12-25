@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this implementation, please cite DreamTamer and the native model(s) used."
+title: DreamTamer
+type: software
+authors:
+  - family-names: Li
+    given-names: Haobo
+  - family-names: Zeng
+    given-names: Yanhong
+  - family-names: Lou
+    given-names: Zeyu
+  - family-names: Lin
+    given-names: ZePeng
+  - family-names: Qian
+    given-names: Haoran
+  - family-names: Zhao
+    given-names: Qin
+  - family-names: Xie
+    given-names: Zhihao
+    affiliation: HUST
+  - family-names: Shen
+    given-names: Yujun
+  - family-names: Zhang
+    given-names: Zhipeng
+version: 0.1.0
+abstract: "Shared reinforcement-learning post-training and evaluation for action-conditioned video world models."

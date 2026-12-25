@@ -1,0 +1,28 @@
+{
+  "condition_id": "task_362_episode_726892_start_000355",
+  "task_id": 362,
+  "raw_episode_id": 726892,
+  "start": 355,
+  "length": 204,
+  "source_repo": "raw_agibotworld_task_362",
+  "task_text": [
+    "Fold shorts",
+    "A pair of shorts is laid out horizontally on the bed in the bedroom."
+  ],
+  "gripper_convention": "raw_state_effector_position; native renderer divides by 120",
+  "input_mode": "first_frame_repeated_4",
+  "sha256": {
+    "actions.npy": "72ad9bf687924b89f986c86b7365b251a7cd1a899e614b6c14c10b11004da228",
+    "extrinsic_head.npy": "0b93c0d9499bd57f936369ea410542b95f032250250a891860a9a213c11a3ccb",
+    "extrinsic_hand_left.npy": "25d9a26d535e0854e3fb044ab070b50dd7fc1ec2b8ec95e816f0422b14317022",
+    "extrinsic_hand_right.npy": "0ad2ea368f2501acc0d80c61b536636924d94f33879f2b04b10bcea6452d9259",
+    "intrinsic_head.npy": "8c931aa65251bd94db9523c9fb2e27de18278453466d3cd722298f7647e276b8",
+    "intrinsic_hand_left.npy": "787d8f59f2e3e8103158f24ebb6f22ed62b3c1bdfab09f8b2dd96cf7e0aacfd7",
+    "intrinsic_hand_right.npy": "e6cd4cfb205220ef39d4734255fa3871de139ed4aa48cdb56da15c52a3a2c77b",
+    "head_color/0.png": "e4394b7436b3a79e06e1690fc74e4679705b4393807fd57943aed7942de94eb8",
+    "hand_left_color/0.png": "1f3524d269b9edced6bda19503f8f1286566eafd7c86a5ea71d31c5d8c010b6a",
+    "hand_right_color/0.png": "4a7f36b9ba6b39bf6204496de7475a7fd1972990b1457c050147262c03bdcaf4"
+  },
+  "rollouts": 8,
+  "source_fps": 30
+}

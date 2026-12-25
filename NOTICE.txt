@@ -1,0 +1,9 @@
+DreamTamer
+Built on NVIDIA Cosmos
+
+External NVIDIA Cosmos and DreamDojo models
+Licensed by NVIDIA Corporation under the NVIDIA Open Model License
+https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license/
+
+These model weights are not included. See THIRD_PARTY.md for the separate
+licenses of the source code and its bundled dependencies.

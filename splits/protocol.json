@@ -1,0 +1,71 @@
+{
+  "genie": {
+    "cases": 1000,
+    "case_ids_sha256": "883cdeb2fa694c1abda27033504ba6286fd687e2563ede0ee654b9734dae4e5f",
+    "seed_order": [
+      12345678,
+      630697565,
+      1053810724,
+      290123862
+    ],
+    "index_file_sha256": "d9d0e2af9a2804460ca7c9b0627b9457dc2886913232aee07528a98929dd5326"
+  },
+  "dreamdojo": {
+    "cases": 1001,
+    "seed_order": [
+      12345678,
+      630697565,
+      1053810724,
+      290123862
+    ],
+    "paired": {
+      "short": {
+        "paired_fdce_cases": 976,
+        "paired_case_ids_sha256": "714cd60e0417f2b0e0c35ffeecde7e0563589b87dada696af14fddd7cd3f0270"
+      },
+      "rollout": {
+        "paired_fdce_cases": 908,
+        "paired_case_ids_sha256": "d3418b6f3574c0f516ed2c14bee4705f352841b646e28778e1df786d249e4341"
+      }
+    },
+    "index_file_sha256": "98e043d01a66f09d4b72a9f9b4fcbc085243229fb2ee0ca4f90aa7340a6db096"
+  },
+  "ctrlworld": {
+    "cases": 256,
+    "seed_order": [
+      42,
+      123,
+      456,
+      789
+    ],
+    "original_val_metadata_sha256": "90d20afc655096ad1c3e91666167067cbf0a1e136a056c80711ebe4e751a78ec",
+    "index_file_sha256": "58c585ee5e42224edc98b101f51b558e8bf1125844d38ba2ffddab984917ef36",
+    "action_normalizer": {
+      "state_01": [
+        0.26806434750556946,
+        -0.4327294635772705,
+        -0.04030886262655259,
+        -3.137441463470459,
+        -1.1820877552032472,
+        -2.164194850921631,
+        0.0
+      ],
+      "state_99": [
+        0.779016628265381,
+        0.432881044149399,
+        0.7722702980041507,
+        3.1374725246429445,
+        0.8749325942993169,
+        1.9998692846298225,
+        0.9911894202232361
+      ],
+      "sha256": "2600dfa23d30faad275e704997c1a27e628b347b98c667522eda8c643ab8cd49"
+    },
+    "video_source_revision": "56b622ac23335c2bb5909e1e3c72416033c65acf",
+    "measured_source_info_sha256": "6fcf83b009b587ea458b2c587ac246111990803a46839660d5a2c53bff88db05",
+    "measured_public_revision_with_matching_info": "e44d3138c64cfeb1c24fbbce087b475fb1233728"
+  },
+  "variance_ddof": 1,
+  "index_only": true,
+  "manifest_version": 2
+}

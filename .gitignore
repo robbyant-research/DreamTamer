@@ -1,0 +1,33 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+build/
+dist/
+.env
+.DS_Store
+outputs/
+checkpoints/
+datasets/
+assets/
+*.pt
+*.pth
+*.safetensors
+*.mp4
+
+# Upstream Python modules and tokenizer resources (not dataset or model payloads).
+!third_party/**/datasets/
+!third_party/**/datasets/**
+!third_party/sam3/sam3/assets/
+!third_party/sam3/sam3/assets/bpe_simple_vocab_16e6.txt.gz
+local/
+runs/
+eval/
+
+# Published inference comparisons for the bundled paper examples.
+!examples/**/videos/**
+
+# Published visualization assets and comparison videos.
+!docs/assets/
+!docs/assets/**

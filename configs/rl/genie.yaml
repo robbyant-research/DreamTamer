@@ -1,0 +1,66 @@
+backend: genie
+model:
+  checkpoint_root: ${GENIE_CHECKPOINT_ROOT}
+  lora_rank: 64
+  lora_alpha: 64
+  denoise_steps: 15
+  dtype: bf16
+dataset:
+  name: agibot_genie
+  manifest: ${TRAIN_MANIFEST}
+validation:
+  manifest: ${VAL_MANIFEST}
+  every: 50
+  cases: 64
+  seeds: [12345678, 630697565, 1053810724, 290123862]
+sampling:
+  mode: fixed
+  eta: 0.7
+  indices:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  probabilities:
+  - 0.34269400352137624
+  - 0.2595109060154402
+  - 0.20559424775289797
+  - 0.08419060763680299
+  - 0.06311955871901748
+  - 0.03247433997213416
+  - 0.012416336382330998
+  scale_correction: true
+  noise_weighting: true
+training:
+  optimizer: adam
+  group_size: 16
+  downside_scale: 150.0
+  variance_lambda: 50.0
+  advantage_clip: 5.0
+  conditions_per_step: 16
+  seed: 20260909
+  learning_rate: 8.0e-05
+  clip_range: 0.2
+  kl_beta: 0.1
+  max_steps: 1000
+  save_every: 50
+reward:
+  fdce_gt_cache_dir: ~/.cache/dreamtamer/fdce
+  mode: multiview
+  precision: fp32
+  cameras:
+  - head
+  - hand_left
+  - hand_right
+  future_start: 4
+  future_end: 28
+  mean_weight: 0.6
+  worst_weight: 0.4
+  dynamics_weight: 0.6
+  visual_weight: 0.4
+  fdce_scale: 100.0
+  sam3_checkpoint: ${SAM3_CHECKPOINT}
+  cowtracker_checkpoint: ${COWTRACKER_CHECKPOINT}
